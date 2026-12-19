@@ -1,0 +1,171 @@
+{
+  "binaries": {
+    "MillionLucene$Schedule.class": "cbf21bb5a4d70437302e5013c5be47d7d1416ba84c3b3cdc5a2ca40961f48e38",
+    "MillionLucene$Snapshot.class": "7faa7590c21f7dbd11a009f0bb59a68ec6ecc4d5b9e229dca62d856b95130af0",
+    "MillionLucene$Tokens.class": "16d8858dd1fd31bc79db22ced49f2d90811d5df263ddea932f992c1920d313cd",
+    "MillionLucene.class": "7bb967a83f2d59aa223b99591aa8e908eca0045de83fa9f2c17f368f657931d6",
+    "lucene-core-10.6.1.jar": "13a83b0285b887009bc9f5c02bef91638bf762dc43a74b612cb0cbcc8fe9606c",
+    "lucene-misc-10.6.1.jar": "8d1aa95bb3ab8417fe0b9835349acf5495b7009b31a9cb0c5af667221f0934d1"
+  },
+  "clock_sha256": "61e23058aa8d4a33e694791ef8892e673f525aa34da3e9b9ab20284d11f7a1f1",
+  "collection": "wiki",
+  "engine": "lucene",
+  "order": "B",
+  "process_ns": 89295244392,
+  "response_sha256": "1748a68c2947aaa21c28dcc7fe09c301f55864b8065ad42bc3683a2618c4a026",
+  "samples": {
+    "end": {
+      "cgroup_cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nice_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 0,
+        "nr_throttled": 0,
+        "system_usec": 11380093,
+        "throttled_usec": 0,
+        "usage_usec": 835440658,
+        "user_usec": 824060565
+      },
+      "cpu_max": "max 100000",
+      "elapsed": 89244216413,
+      "hz": 100,
+      "minor_faults": 154610,
+      "monotonic_ns": 31192577412,
+      "pageins": 0,
+      "peak_rss": 719245312,
+      "pressure": {
+        "cpu": "some avg10=0.00 avg60=0.00 avg300=0.03 total=11984775\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+        "io": "some avg10=0.00 avg60=0.04 avg300=0.09 total=8994775\nfull avg10=0.00 avg60=0.04 avg300=0.08 total=8156014",
+        "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=0\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0"
+      },
+      "private": 717131776,
+      "process_cpu_ns": 97110651415,
+      "pss": 717256704,
+      "resident": 719245312,
+      "smaps_bytes": {
+        "Private_Clean": 97562624,
+        "Private_Dirty": 619569152,
+        "Pss": 717256704,
+        "Pss_Anon": 619556864,
+        "Pss_File": 97699840,
+        "Rss": 719245312,
+        "Swap": 0
+      },
+      "status_bytes": {
+        "RssAnon": 619556864,
+        "RssFile": 99688448,
+        "VmHWM": 719245312,
+        "VmRSS": 719245312,
+        "VmSwap": 0
+      },
+      "system_cpu_ticks": [
+        202519,
+        0,
+        6694,
+        295852,
+        2507,
+        0,
+        5,
+        0
+      ],
+      "system_ticks": 53,
+      "threads": 22,
+      "user_ticks": 9657
+    },
+    "start": {
+      "cgroup_cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nice_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 0,
+        "nr_throttled": 0,
+        "system_usec": 11354119,
+        "throttled_usec": 0,
+        "usage_usec": 804154146,
+        "user_usec": 792800026
+      },
+      "cpu_max": "max 100000",
+      "elapsed": 58040011924,
+      "hz": 100,
+      "minor_faults": 154591,
+      "monotonic_ns": 0,
+      "pageins": 0,
+      "peak_rss": 719179776,
+      "pressure": {
+        "cpu": "some avg10=0.00 avg60=0.00 avg300=0.04 total=11974242\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+        "io": "some avg10=0.01 avg60=0.08 avg300=0.11 total=8994772\nfull avg10=0.01 avg60=0.08 avg300=0.10 total=8156011",
+        "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=0\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0"
+      },
+      "private": 717066240,
+      "process_cpu_ns": 65836164652,
+      "pss": 717191168,
+      "resident": 719179776,
+      "smaps_bytes": {
+        "Private_Clean": 97562624,
+        "Private_Dirty": 619503616,
+        "Pss": 717191168,
+        "Pss_Anon": 619491328,
+        "Pss_File": 97699840,
+        "Rss": 719179776,
+        "Swap": 0
+      },
+      "status_bytes": {
+        "RssAnon": 619491328,
+        "RssFile": 99688448,
+        "VmHWM": 719179776,
+        "VmRSS": 719179776,
+        "VmSwap": 0
+      },
+      "system_cpu_ticks": [
+        199391,
+        0,
+        6689,
+        286506,
+        2507,
+        0,
+        5,
+        0
+      ],
+      "system_ticks": 52,
+      "threads": 22,
+      "user_ticks": 6531
+    }
+  },
+  "sha256": "52665b4230bae15e400621822fcd49be8881bb909da2f6f2a419b293803c9777",
+  "stdout": {
+    "JDK": "27.0.1.1",
+    "Lucene": "10.6.1",
+    "Q": "8040",
+    "R": "4",
+    "W": "3",
+    "b": "0.75",
+    "df_checked": "10155",
+    "directory": "MMapDirectory",
+    "docs": "1000000",
+    "end_ms": "89229",
+    "index_bytes": "76084957",
+    "index_ns": "14823415727",
+    "k": "10",
+    "k1": "1.2",
+    "nonempty": "999986",
+    "segments": "1",
+    "similarity": "BM25",
+    "start_ms": "58037",
+    "tokens": "60550778",
+    "warm_queries": "20603",
+    "warm_returned": "202894"
+  },
+  "timebase": [
+    1,
+    1
+  ],
+  "vm": {
+    "all_jit_events": 27,
+    "gc_pause_ms": 13.343,
+    "gc_pauses": 25,
+    "lucene_jit_events": 5,
+    "vector_bits": 128
+  }
+}

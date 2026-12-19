@@ -1,0 +1,11 @@
+/work/
+/cache/
+/.venv/
+/out/
+/bench/rust/target/
+__pycache__/
+*.pyc
+*.class
+.DS_Store
+.ruff_cache/
+/bench/infino-101/target/

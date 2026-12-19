@@ -1,0 +1,177 @@
+{
+  "binaries": {
+    "BPMillion$Schedule.class": "cf5644cb49f81d6d3fb0b6f6ac607849173a43ceb4464859b2e8a3a3c1146fe1",
+    "BPMillion$Snapshot.class": "ac00e1b55ec75c9b9c057269d148a051111ed61f8085b5705ec03da9a5356342",
+    "BPMillion$Tokens.class": "51660fc8a2aed10f7ecdfbccd3c30f2b442d49f55cf95ec078fcb627dbe252ed",
+    "BPMillion.class": "92a09b5ebe2daeda4e6f4238c8504b54c5747207b4fa39100149dfd351359ce3",
+    "lucene-core-10.6.1.jar": "13a83b0285b887009bc9f5c02bef91638bf762dc43a74b612cb0cbcc8fe9606c",
+    "lucene-misc-10.6.1.jar": "8d1aa95bb3ab8417fe0b9835349acf5495b7009b31a9cb0c5af667221f0934d1"
+  },
+  "clock_sha256": "1ee20a62d9299f005db053d7b5105b821421bfcc775ef9f6eb1b60ce0c3fb2ab",
+  "collection": "wiki",
+  "engine": "bp",
+  "order": "A",
+  "process_ns": 123458914427,
+  "response_sha256": "95754fe2f342c0a8f94cf7326a3e361755ef505f696d475b8ea33e0f031e9d1e",
+  "samples": {
+    "end": {
+      "cgroup_cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nice_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 0,
+        "nr_throttled": 0,
+        "system_usec": 6055764,
+        "throttled_usec": 0,
+        "usage_usec": 373193751,
+        "user_usec": 367137987
+      },
+      "cpu_max": "max 100000",
+      "elapsed": 123410739878,
+      "hz": 100,
+      "minor_faults": 173751,
+      "monotonic_ns": 28508603741,
+      "pageins": 0,
+      "peak_rss": 926785536,
+      "pressure": {
+        "cpu": "some avg10=0.00 avg60=0.00 avg300=0.22 total=11662190\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+        "io": "some avg10=0.00 avg60=0.04 avg300=0.26 total=8601404\nfull avg10=0.00 avg60=0.04 avg300=0.25 total=7763914",
+        "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=0\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0"
+      },
+      "private": 713277440,
+      "process_cpu_ns": 133450611174,
+      "pss": 713442304,
+      "resident": 715657216,
+      "smaps_bytes": {
+        "Private_Clean": 98988032,
+        "Private_Dirty": 614289408,
+        "Pss": 713442304,
+        "Pss_Anon": 614277120,
+        "Pss_File": 99165184,
+        "Rss": 715657216,
+        "Swap": 0
+      },
+      "status_bytes": {
+        "RssAnon": 614277120,
+        "RssFile": 101380096,
+        "VmHWM": 926785536,
+        "VmRSS": 715657216,
+        "VmSwap": 0
+      },
+      "system_cpu_ticks": [
+        156814,
+        0,
+        6135,
+        175151,
+        2393,
+        0,
+        5,
+        0
+      ],
+      "system_ticks": 98,
+      "threads": 22,
+      "user_ticks": 13246
+    },
+    "start": {
+      "cgroup_cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nice_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 0,
+        "nr_throttled": 0,
+        "system_usec": 6030693,
+        "throttled_usec": 0,
+        "usage_usec": 344505720,
+        "user_usec": 338475027
+      },
+      "cpu_max": "max 100000",
+      "elapsed": 94891700933,
+      "hz": 100,
+      "minor_faults": 173720,
+      "monotonic_ns": 0,
+      "pageins": 0,
+      "peak_rss": 926785536,
+      "pressure": {
+        "cpu": "some avg10=0.00 avg60=0.00 avg300=0.25 total=11648931\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+        "io": "some avg10=0.01 avg60=0.07 avg300=0.29 total=8601403\nfull avg10=0.01 avg60=0.07 avg300=0.27 total=7763913",
+        "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=0\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0"
+      },
+      "private": 713162752,
+      "process_cpu_ns": 104773127693,
+      "pss": 713327616,
+      "resident": 715542528,
+      "smaps_bytes": {
+        "Private_Clean": 98988032,
+        "Private_Dirty": 614174720,
+        "Pss": 713327616,
+        "Pss_Anon": 614162432,
+        "Pss_File": 99165184,
+        "Rss": 715542528,
+        "Swap": 0
+      },
+      "status_bytes": {
+        "RssAnon": 614162432,
+        "RssFile": 101380096,
+        "VmHWM": 926785536,
+        "VmRSS": 715542528,
+        "VmSwap": 0
+      },
+      "system_cpu_ticks": [
+        153948,
+        0,
+        6131,
+        166617,
+        2393,
+        0,
+        5,
+        0
+      ],
+      "system_ticks": 96,
+      "threads": 22,
+      "user_ticks": 10380
+    }
+  },
+  "sha256": "b6dfa4bafbcccd86294d1fb41eebb34bde5dfeaf8e3c0e98d5adf1bc39878ceb",
+  "stdout": {
+    "JDK": "27.0.1.1",
+    "Lucene": "10.6.1",
+    "Q": "8040",
+    "R": "4",
+    "W": "3",
+    "b": "0.75",
+    "bp_budget_mb": "256",
+    "df_checked": "10155",
+    "directory": "MMapDirectory",
+    "docs": "1000000",
+    "end_ms": "123396",
+    "index_bytes": "77501957",
+    "index_ns": "53271277852",
+    "k": "10",
+    "k1": "1.2",
+    "map_ns": "26433036",
+    "map_payload_bytes": "4000000",
+    "nonempty": "999986",
+    "reassigned_ids": "999999",
+    "reordered": "true",
+    "segments": "1",
+    "similarity": "BM25",
+    "start_ms": "94889",
+    "tokens": "60550778",
+    "variant": "BP",
+    "warm_queries": "22193",
+    "warm_returned": "218594"
+  },
+  "timebase": [
+    1,
+    1
+  ],
+  "vm": {
+    "all_jit_events": 30,
+    "gc_pause_ms": 12.683,
+    "gc_pauses": 27,
+    "lucene_jit_events": 3,
+    "vector_bits": 128
+  }
+}

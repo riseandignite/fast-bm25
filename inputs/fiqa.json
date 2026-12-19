@@ -1,0 +1,26 @@
+{
+  "archive_sha256": "32c7df99ed21252fdfb2cf3f5673502a8d245ee0c44c4a133570d92ce2b3ad02",
+  "cutoff": 2767,
+  "documents": 57638,
+  "inputs": {
+    "A.bin": "295cac24335906df161e67b59dfd2da81eb50f76034702fc878fa7cb09a8c8af",
+    "B.bin": "3046c8bc6cef98919b0bc903275e978df073dda8deeb227ab38c0322b57cb17f",
+    "queries.bin": "103f6ae2fe4246fff4c655342c33346d99ea92b73bc64b8579398a502cea6eb3",
+    "text.bin": "31b7214eca8662752fb53a17cd444252c8345a19737b01669d0f876cb787fac9"
+  },
+  "prepared_source": {
+    "impact": "ae91ffa35937b12197b11462dff5b7a3827dcb673c80293bb3d7ac41714bddcd",
+    "oracle": "58765bdefd303473a57296edf05304b7e0572308ef8f8026fa892c120cb4e219",
+    "relative": "f9ca927765c89787abff4d366722b722ed6d75bac45e3163c128f9e4c65e3e9f",
+    "stream": "7dd25e4764302559e17074a25640545d832936f1196cd610af0dce3481a3e757"
+  },
+  "query_id_sha256": "4032ed58d78a80b202acfed609d5d905c6fbec664072dd4574b7aa2f2f46a95b",
+  "questions": 648,
+  "seed": 1218200,
+  "source": {
+    "impact": "0fa5b852d85c3b3b632c81001458d373304fbe19f1cd4c206ce5784935479ec7",
+    "oracle": "411f8214da570fc4e2b461628636082ad980a09494e33ebdb0555080f76a0f41",
+    "stream": "d6a3dfc8e398658e587783d6619bd3d1329207706ca71b3431dca40ff3b3cde9"
+  },
+  "tokens": 7995156
+}

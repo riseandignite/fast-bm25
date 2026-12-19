@@ -1,0 +1,93 @@
+{
+  "binaries": {
+    "BPMillion$Schedule.class": "cf5644cb49f81d6d3fb0b6f6ac607849173a43ceb4464859b2e8a3a3c1146fe1",
+    "BPMillion$Snapshot.class": "ac00e1b55ec75c9b9c057269d148a051111ed61f8085b5705ec03da9a5356342",
+    "BPMillion$Tokens.class": "51660fc8a2aed10f7ecdfbccd3c30f2b442d49f55cf95ec078fcb627dbe252ed",
+    "BPMillion.class": "92a09b5ebe2daeda4e6f4238c8504b54c5747207b4fa39100149dfd351359ce3",
+    "lucene-core-10.6.1.jar": "13a83b0285b887009bc9f5c02bef91638bf762dc43a74b612cb0cbcc8fe9606c",
+    "lucene-misc-10.6.1.jar": "8d1aa95bb3ab8417fe0b9835349acf5495b7009b31a9cb0c5af667221f0934d1"
+  },
+  "clock_sha256": "ee269ed78324fd97ad4794808f6d3546bf37e8bad6f8daf0d358bc501a8d2d35",
+  "collection": "scidocs",
+  "engine": "bp",
+  "order": "A",
+  "process_ns": 21999383625,
+  "response_sha256": "284dca660e91a24bc21dcf8fcb0fb95aaf310e8787e16821022a6b9b3ebe3180",
+  "samples": {
+    "end": {
+      "cycles": 111560552210,
+      "elapsed": 21993930459,
+      "footprint": 448595096,
+      "instructions": 393589973260,
+      "p_cycles": 109687250021,
+      "p_instructions": 390578895185,
+      "p_system": 5576637,
+      "p_user": 644769260,
+      "pageins": 0,
+      "peak": 448595096,
+      "read_bytes": 0,
+      "resident": 478511104,
+      "system": 8205924,
+      "user": 659273344,
+      "write_bytes": 25804800
+    },
+    "start": {
+      "cycles": 110013507842,
+      "elapsed": 21689442459,
+      "footprint": 448414872,
+      "instructions": 388238371420,
+      "p_cycles": 108148245886,
+      "p_instructions": 385231608577,
+      "p_system": 5514105,
+      "p_user": 635777443,
+      "pageins": 0,
+      "peak": 448414872,
+      "read_bytes": 0,
+      "resident": 478314496,
+      "system": 8112350,
+      "user": 650224992,
+      "write_bytes": 25804800
+    }
+  },
+  "sha256": "64b7cfaa363a72156387e630b9a641a36001c3af4e733bdedb66253f3d71bb40",
+  "stdout": {
+    "JDK": "27.0.1.1",
+    "Lucene": "10.6.1",
+    "Q": "1128",
+    "R": "4",
+    "W": "3",
+    "b": "0.75",
+    "bp_budget_mb": "256",
+    "df_checked": "3197",
+    "directory": "MMapDirectory",
+    "docs": "25657",
+    "end_ms": "21988",
+    "index_bytes": "4527009",
+    "index_ns": "1348325333",
+    "k": "10",
+    "k1": "1.2",
+    "map_ns": "2328458",
+    "map_payload_bytes": "102628",
+    "nonempty": "25657",
+    "reassigned_ids": "25657",
+    "reordered": "true",
+    "segments": "1",
+    "similarity": "BM25",
+    "start_ms": "21684",
+    "tokens": "4673723",
+    "variant": "BP",
+    "warm_queries": "298332",
+    "warm_returned": "2661730"
+  },
+  "timebase": [
+    125,
+    3
+  ],
+  "vm": {
+    "all_jit_events": 30,
+    "gc_pause_ms": 1.807,
+    "gc_pauses": 4,
+    "lucene_jit_events": 0,
+    "vector_bits": 128
+  }
+}

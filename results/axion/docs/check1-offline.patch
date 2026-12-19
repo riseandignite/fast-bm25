@@ -1,0 +1,18 @@
+--- check1.py
++++ check1.py
+@@ -110,11 +110,10 @@
+                 for q in worst:
+                     bad.append(dict(panel=panel,engine=e,qid=q,mean_us=sum(times['A',e][q]+times['B',e][q])/8000,max_us=max(times['A',e][q]+times['B',e][q])/1000))
+         if name=='wiki':
+-            from prepare import read_queries
+-            from common import DATA
+-            query=list(read_queries(DATA/'wiki/queries.bin'))
+-            h=[q for q in groups['game'] if query[q]==['the','incredibles']]
+-            assert len(h)==1
++            # Offline only. The VM identified this query from the original token stream.
++            assert digest(home/'features.json') == meta['files']['features.json']
++            h=[q for q in groups['game'] if labs[q]==['game',2,2,1,867061,867074]]
++            assert h == [5764]
+             q=h[0]
+             for e in ORDERS['A']:
+                 s=times['A',e][q]+times['B',e][q]

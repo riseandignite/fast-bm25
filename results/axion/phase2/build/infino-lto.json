@@ -1,0 +1,17 @@
+{
+  "archive": "9edd8f491dcb53413a2dbf2cd5403c9aee5d6b8f5139a9a17eb41a5731ee7259",
+  "binary_sha256": "3d130b292d19e321bd9ee48431f8576c9d20af207c99480e714187829af273c0",
+  "codegen": [
+    "opt-level=3",
+    "lto=thin",
+    "codegen-units=16",
+    "strip=debuginfo",
+    "target-cpu=native"
+  ],
+  "entry": "extern crate self as infino;\n#[path=\"bench/rust/src/main.rs\"] mod tenth;\nfn main() {tenth::main()}\n",
+  "graph_sha256": "bf41e6c93f28ae7222d10ede096620d1fea511fa74b4019cfe36418b16f18e1f",
+  "packages": 376,
+  "tree": "24513cba611ce5e7deeeb795be53f62111e5dfb5921cd32e44948d6656da219c",
+  "verified_files": 594,
+  "version": "1.1.0"
+}

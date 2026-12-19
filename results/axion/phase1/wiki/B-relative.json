@@ -1,0 +1,145 @@
+{
+  "binaries": {
+    "relative": "c8783e32292a736b24b7014a7468b310b9148a7085a6a854b601d7292754f260"
+  },
+  "clock_sha256": "4a831c56a5a25b60b6168c9e79a6ebe80cf6c3fff96987f68b59c44e821be084",
+  "collection": "wiki",
+  "engine": "relative",
+  "order": "B",
+  "process_ns": 19829234969,
+  "response_sha256": "581f71bf7c205033673574082fe3d35ee93c6ef2a34bec45c1d8bf1bae3a2e31",
+  "samples": {
+    "end": {
+      "cgroup_cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nice_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 0,
+        "nr_throttled": 0,
+        "system_usec": 10695075,
+        "throttled_usec": 0,
+        "usage_usec": 737642125,
+        "user_usec": 726947050
+      },
+      "cpu_max": "max 100000",
+      "elapsed": 19648041516,
+      "hz": 100,
+      "minor_faults": 274594,
+      "monotonic_ns": 6258012586,
+      "pageins": 0,
+      "peak_rss": 1044750336,
+      "pressure": {
+        "cpu": "some avg10=0.00 avg60=0.00 avg300=0.05 total=11949511\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+        "io": "some avg10=0.00 avg60=0.01 avg300=0.10 total=8894401\nfull avg10=0.00 avg60=0.01 avg300=0.09 total=8055696",
+        "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=0\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0"
+      },
+      "private": 1030266880,
+      "process_cpu_ns": 19617138091,
+      "pss": 1031524352,
+      "resident": 1036333056,
+      "smaps_bytes": {
+        "Private_Clean": 241664,
+        "Private_Dirty": 1030025216,
+        "Pss": 1031524352,
+        "Pss_Anon": 1030025216,
+        "Pss_File": 1499136,
+        "Rss": 1036333056,
+        "Swap": 0
+      },
+      "status_bytes": {
+        "RssAnon": 1030025216,
+        "RssFile": 6307840,
+        "VmHWM": 1044750336,
+        "VmRSS": 1036333056,
+        "VmSwap": 0
+      },
+      "system_cpu_ticks": [
+        192803,
+        0,
+        6620,
+        269723,
+        2475,
+        0,
+        5,
+        0
+      ],
+      "system_ticks": 30,
+      "threads": 1,
+      "user_ticks": 1931
+    },
+    "start": {
+      "cgroup_cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nice_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 0,
+        "nr_throttled": 0,
+        "system_usec": 10678095,
+        "throttled_usec": 0,
+        "usage_usec": 731370548,
+        "user_usec": 720692452
+      },
+      "cpu_max": "max 100000",
+      "elapsed": 13375784832,
+      "hz": 100,
+      "minor_faults": 274325,
+      "monotonic_ns": 0,
+      "pageins": 0,
+      "peak_rss": 1044750336,
+      "pressure": {
+        "cpu": "some avg10=0.00 avg60=0.00 avg300=0.05 total=11948993\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+        "io": "some avg10=0.00 avg60=0.01 avg300=0.10 total=8894400\nfull avg10=0.00 avg60=0.01 avg300=0.10 total=8055695",
+        "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=0\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0"
+      },
+      "private": 1029165056,
+      "process_cpu_ns": 13359666819,
+      "pss": 1030422528,
+      "resident": 1035231232,
+      "smaps_bytes": {
+        "Private_Clean": 241664,
+        "Private_Dirty": 1028923392,
+        "Pss": 1030422528,
+        "Pss_Anon": 1028923392,
+        "Pss_File": 1499136,
+        "Rss": 1035231232,
+        "Swap": 0
+      },
+      "status_bytes": {
+        "RssAnon": 1028923392,
+        "RssFile": 6307840,
+        "VmHWM": 1044750336,
+        "VmRSS": 1035231232,
+        "VmSwap": 0
+      },
+      "system_cpu_ticks": [
+        192178,
+        0,
+        6618,
+        267842,
+        2474,
+        0,
+        5,
+        0
+      ],
+      "system_ticks": 30,
+      "threads": 1,
+      "user_ticks": 1305
+    }
+  },
+  "sha256": "f8f245a47b538dd4bc4070fb58d579a2bd1e163ff7da7e7a44a716ad8eb14dc5",
+  "stdout": {
+    "N": "1000000",
+    "build_ns": "8622729452",
+    "posting_bytes": "197623560",
+    "postings": "43682801",
+    "sha256": "853465930418cd1409eb7271fb09608157c9fea11fb50c449757015fd5a27ba1",
+    "tokens": "60550778",
+    "vocab": "699988"
+  },
+  "timebase": [
+    1,
+    1
+  ]
+}

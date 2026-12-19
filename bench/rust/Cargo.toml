@@ -1,0 +1,20 @@
+[package]
+name="measured-lexical"
+version="0.1.0"
+edition="2024"
+[dependencies]
+infino = {version = "=1.1.0", features=["test-helpers"], optional=true}
+tantivy = {version = "=0.27.0", optional=true}
+tokio = {version="1", features=["rt","rt-multi-thread"], optional=true}
+arrow-array={version="58",optional=true}
+arrow-schema={version="58",optional=true}
+rayon={version="1",optional=true}
+sha2="0.10"
+[features]
+t=["dep:tantivy"]
+i=["dep:infino","dep:tokio","dep:arrow-array","dep:arrow-schema","dep:rayon"]
+[profile.release]
+opt-level=3
+debug=0
+codegen-units=16
+lto=false

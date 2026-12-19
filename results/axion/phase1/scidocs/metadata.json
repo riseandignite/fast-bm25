@@ -1,0 +1,38 @@
+{
+  "cutoff": 1232,
+  "documents": 25657,
+  "files": {
+    "A.bin": "39e121806cf23f8e965e55a3b514b9582e57d285d6854f6e5aa2ddcc405c5f2d",
+    "B.bin": "0f803e1530bee4df0d01444aa4ccb8bee1a36c22554b893b9e0cdae5261f7373",
+    "C.bin": "e0840b2cdb2a69ab8bd9fdd23e264cd574a684559c569d7849d7d3c890ba183d",
+    "D.bin": "8b8b5b0e19b8bb9af166d5f6e8fadff1a30d959a434caf56ebe00d75e933093d",
+    "df.tsv": "de6bde069ebc8ddb2888f9cbc48289e84d45f9b2b302e7b1869d5c99576adde9",
+    "features.json": "4c10131c160aadb360733b77a5d19ae6cad676283b9d79184ee243f72ac1349e",
+    "qrels.json": "90116b5f0f071ba0a1bfb54652a337afdd3b3749896fb5a834fb733d7a2ab797",
+    "queries.bin": "243c7b740c40345fecbb05e74e8f62994c0dd8e489fcdf1a7f820a98a4bb8dfc",
+    "singleton.json": "d6c6ff4e51db4b4327317fa4ffe5b210da5e99d393ff03a50e86cbeb66b8194a",
+    "text.bin": "f2c5cea0c49aa08afb3ec453d420f483dd73b812676345546b75598e018a4427"
+  },
+  "name": "scidocs",
+  "nonempty": 25657,
+  "panels": [
+    [
+      "scidocs",
+      1000,
+      191226
+    ],
+    [
+      "absent",
+      64,
+      191229
+    ],
+    [
+      "singleton",
+      64,
+      191230
+    ]
+  ],
+  "query_terms": 3197,
+  "questions": 1128,
+  "tokens": 4673723
+}

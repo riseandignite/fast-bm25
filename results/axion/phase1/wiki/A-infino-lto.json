@@ -1,0 +1,143 @@
+{
+  "binaries": {
+    "infino-lto": "0cf8fa31170f054a94f214839d7acd35d8795646ff10bdc1bfe5b36566c4a13b"
+  },
+  "clock_sha256": "1e6f3960515777f4e0112ffc0c4c687614d1566bcec5b43bc682d21ec43ec1b5",
+  "collection": "wiki",
+  "engine": "infino-lto",
+  "order": "A",
+  "process_ns": 35956051719,
+  "response_sha256": "023aec1b2ded97e628e27b3a12ae5ca30dd67682571d58f5658d452b28aee1e0",
+  "samples": {
+    "end": {
+      "cgroup_cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nice_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 0,
+        "nr_throttled": 0,
+        "system_usec": 5004718,
+        "throttled_usec": 0,
+        "usage_usec": 239243168,
+        "user_usec": 234238449
+      },
+      "cpu_max": "max 100000",
+      "elapsed": 35952677002,
+      "hz": 100,
+      "minor_faults": 28969,
+      "monotonic_ns": 17783624600,
+      "pageins": 0,
+      "peak_rss": 661417984,
+      "pressure": {
+        "cpu": "some avg10=0.00 avg60=0.00 avg300=0.36 total=11608000\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+        "io": "some avg10=0.00 avg60=0.05 avg300=0.39 total=8511556\nfull avg10=0.00 avg60=0.05 avg300=0.36 total=7674457",
+        "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=0\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0"
+      },
+      "private": 142946304,
+      "process_cpu_ns": 35906987161,
+      "pss": 143072256,
+      "resident": 144687104,
+      "smaps_bytes": {
+        "Private_Clean": 10223616,
+        "Private_Dirty": 132722688,
+        "Pss": 143072256,
+        "Pss_Anon": 132722688,
+        "Pss_File": 10349568,
+        "Rss": 144687104,
+        "Swap": 0
+      },
+      "status_bytes": {
+        "RssAnon": 132722688,
+        "RssFile": 11964416,
+        "VmHWM": 661417984,
+        "VmRSS": 144687104,
+        "VmSwap": 0
+      },
+      "system_cpu_ticks": [
+        143523,
+        0,
+        6022,
+        139066,
+        2343,
+        0,
+        5,
+        0
+      ],
+      "system_ticks": 56,
+      "threads": 2,
+      "user_ticks": 3533
+    },
+    "start": {
+      "cgroup_cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nice_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 0,
+        "nr_throttled": 0,
+        "system_usec": 4999849,
+        "throttled_usec": 0,
+        "usage_usec": 221459920,
+        "user_usec": 216460070
+      },
+      "cpu_max": "max 100000",
+      "elapsed": 18167936733,
+      "hz": 100,
+      "minor_faults": 28578,
+      "monotonic_ns": 0,
+      "pageins": 0,
+      "peak_rss": 661417984,
+      "pressure": {
+        "cpu": "some avg10=0.00 avg60=0.00 avg300=0.38 total=11606061\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+        "io": "some avg10=0.00 avg60=0.07 avg300=0.41 total=8511502\nfull avg10=0.00 avg60=0.07 avg300=0.39 total=7674403",
+        "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=0\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0"
+      },
+      "private": 139882496,
+      "process_cpu_ns": 18124212247,
+      "pss": 140008448,
+      "resident": 141623296,
+      "smaps_bytes": {
+        "Private_Clean": 10223616,
+        "Private_Dirty": 129658880,
+        "Pss": 140008448,
+        "Pss_Anon": 129658880,
+        "Pss_File": 10349568,
+        "Rss": 141623296,
+        "Swap": 0
+      },
+      "status_bytes": {
+        "RssAnon": 129658880,
+        "RssFile": 11964416,
+        "VmHWM": 661417984,
+        "VmRSS": 141623296,
+        "VmSwap": 0
+      },
+      "system_cpu_ticks": [
+        141745,
+        0,
+        6021,
+        133733,
+        2341,
+        0,
+        5,
+        0
+      ],
+      "system_ticks": 56,
+      "threads": 2,
+      "user_ticks": 1755
+    }
+  },
+  "sha256": "0921f49b8b2c027d5817526d50e85f5e9ca66935bfe799b632c88158e0fceee4",
+  "stdout": {
+    "df_checked": "10155",
+    "index_bytes": "81090275",
+    "index_ns": "4847592337",
+    "nonempty": "999986",
+    "tokens": "60550778"
+  },
+  "timebase": [
+    1,
+    1
+  ]
+}

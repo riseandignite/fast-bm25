@@ -1,0 +1,59 @@
+{
+  "binaries": {
+    "infino-lto": "f3884b3dfe161dc68e70c332b620f61741ab582500334101d2e328d5fc48c7cf"
+  },
+  "clock_sha256": "f7091c5e7595f8dcff23d2ff01006a96e9ab78ff94b3357978fdbe3d787741a2",
+  "collection": "scidocs",
+  "engine": "infino-lto",
+  "order": "A",
+  "process_ns": 501130000,
+  "response_sha256": "5bd4f551bd95907c99ccdb026412e748369583d5d803be18de96875e55f2114b",
+  "samples": {
+    "end": {
+      "cycles": 2059423107,
+      "elapsed": 499478875,
+      "footprint": 95470144,
+      "instructions": 8070154349,
+      "p_cycles": 2059423107,
+      "p_instructions": 8070154349,
+      "p_system": 253614,
+      "p_user": 11677579,
+      "pageins": 0,
+      "peak": 95470144,
+      "read_bytes": 4096,
+      "resident": 104923136,
+      "system": 253614,
+      "user": 11677579,
+      "write_bytes": 8597504
+    },
+    "start": {
+      "cycles": 1265516535,
+      "elapsed": 306556917,
+      "footprint": 95453760,
+      "instructions": 4524590039,
+      "p_cycles": 1265516535,
+      "p_instructions": 4524590039,
+      "p_system": 249938,
+      "p_user": 7053693,
+      "pageins": 0,
+      "peak": 95453760,
+      "read_bytes": 4096,
+      "resident": 104906752,
+      "system": 249938,
+      "user": 7053693,
+      "write_bytes": 8597504
+    }
+  },
+  "sha256": "73359df06f9397d8079acb3892d820411c3a558a3ed43892a4efda60f7d9a853",
+  "stdout": {
+    "df_checked": "3197",
+    "index_bytes": "4771428",
+    "index_ns": "156444042",
+    "nonempty": "25657",
+    "tokens": "4673723"
+  },
+  "timebase": [
+    125,
+    3
+  ]
+}

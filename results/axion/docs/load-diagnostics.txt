@@ -1,0 +1,85 @@
+steal_ticks 0 to 0
+throttled_us 0 to 0
+major_faults 0 to 0
+max_swap 0 to 0
+tick_delta_ms -9.39147 to 8.20719
+caller_busy_fraction 0.995158 to 0.999653
+load-only capacity / measured QPS 171.041 to 9019.12
+controller bracket minus native wall, ms 0.08352 to 0.23027
+host nonidle minus process CPU, seconds -0.00641033 to 0.0417893
+fresh-relative 1 QPS 4687.8 to 4719.62 max/min - 1 % 0.68 process CPU/wall 0.999944 to 0.999979
+  memory some pressure % of elapsed 0 to 0
+  cpu some pressure % of elapsed 0.00238785 to 0.0237743
+  io some pressure % of elapsed 0 to 1.04997
+fresh-relative 2 QPS 9489.19 to 9517.97 max/min - 1 % 0.3 process CPU/wall 1.99965 to 1.99974
+  memory some pressure % of elapsed 0 to 0
+  cpu some pressure % of elapsed 0.0138605 to 0.0378975
+  io some pressure % of elapsed 0 to 0
+fresh-relative 4 QPS 19155.6 to 19228.3 max/min - 1 % 0.38 process CPU/wall 3.99321 to 3.99886
+  memory some pressure % of elapsed 0 to 0
+  cpu some pressure % of elapsed 0.607352 to 1.09882
+  io some pressure % of elapsed 0 to 0
+fresh-compact-lto 1 QPS 1809.33 to 1840.32 max/min - 1 % 1.71 process CPU/wall 0.999982 to 0.999987
+  memory some pressure % of elapsed 0 to 0
+  cpu some pressure % of elapsed 0.013259 to 0.019534
+  io some pressure % of elapsed 0 to 1.13083e-05
+fresh-compact-lto 2 QPS 3628.69 to 3673.86 max/min - 1 % 1.24 process CPU/wall 1.99951 to 1.99993
+  memory some pressure % of elapsed 0 to 0
+  cpu some pressure % of elapsed 0.0190696 to 0.0414011
+  io some pressure % of elapsed 0 to 0
+fresh-compact-lto 4 QPS 7447.64 to 7476.34 max/min - 1 % 0.39 process CPU/wall 3.99549 to 3.99942
+  memory some pressure % of elapsed 0 to 0
+  cpu some pressure % of elapsed 0.0733825 to 0.223229
+  io some pressure % of elapsed 0 to 0.0307448
+fresh-bp 1 QPS 978.969 to 1003.6 max/min - 1 % 2.52 process CPU/wall 1.00091 to 1.00199
+  memory some pressure % of elapsed 0 to 0
+  cpu some pressure % of elapsed 0.0180406 to 0.0269913
+  io some pressure % of elapsed 1.2266e-05 to 0.00372271
+fresh-bp 2 QPS 1990.03 to 2030.68 max/min - 1 % 2.04 process CPU/wall 2.00023 to 2.00037
+  memory some pressure % of elapsed 0 to 0
+  cpu some pressure % of elapsed 0.0286813 to 0.0371903
+  io some pressure % of elapsed 0 to 0.00546788
+fresh-bp 4 QPS 4047.72 to 4084.75 max/min - 1 % 0.91 process CPU/wall 3.98611 to 3.99065
+  memory some pressure % of elapsed 0 to 0
+  cpu some pressure % of elapsed 0.399275 to 0.488229
+  io some pressure % of elapsed 0 to 0.00486991
+game-bp 1 QPS 7697.15 to 7759 max/min - 1 % 0.8 process CPU/wall 1.00219 to 1.0028
+  memory some pressure % of elapsed 0 to 0
+  cpu some pressure % of elapsed 0.0290746 to 0.0523861
+  io some pressure % of elapsed 0.000166998 to 0.0135658
+game-bp 2 QPS 15569.7 to 15685.8 max/min - 1 % 0.75 process CPU/wall 1.99975 to 2.00255
+  memory some pressure % of elapsed 0 to 0
+  cpu some pressure % of elapsed 0.0746135 to 0.132693
+  io some pressure % of elapsed 0 to 0.0021928
+game-bp 4 QPS 31063.1 to 31282.2 max/min - 1 % 0.71 process CPU/wall 3.96899 to 3.97305
+  memory some pressure % of elapsed 0 to 0
+  cpu some pressure % of elapsed 0.602722 to 0.872224
+  io some pressure % of elapsed 0 to 0
+game-compact-lto 1 QPS 15143.2 to 15393.2 max/min - 1 % 1.65 process CPU/wall 0.999841 to 0.999985
+  memory some pressure % of elapsed 0 to 0
+  cpu some pressure % of elapsed 0.0146524 to 0.0395503
+  io some pressure % of elapsed 0 to 6.26787e-05
+game-compact-lto 2 QPS 30491.7 to 30831 max/min - 1 % 1.11 process CPU/wall 1.99974 to 1.99991
+  memory some pressure % of elapsed 0 to 0
+  cpu some pressure % of elapsed 0.00343284 to 0.0568601
+  io some pressure % of elapsed 2.55223e-05 to 0.000328139
+game-compact-lto 4 QPS 61792.9 to 62525 max/min - 1 % 1.18 process CPU/wall 3.99181 to 3.9977
+  memory some pressure % of elapsed 0 to 0
+  cpu some pressure % of elapsed 0.112792 to 0.462732
+  io some pressure % of elapsed 0 to 0
+game-relative 1 QPS 11048.8 to 11183.6 max/min - 1 % 1.22 process CPU/wall 0.999933 to 0.999969
+  memory some pressure % of elapsed 0 to 0
+  cpu some pressure % of elapsed 0.00396951 to 0.0164176
+  io some pressure % of elapsed 0 to 7.37456e-05
+game-relative 2 QPS 22497.4 to 22588.6 max/min - 1 % 0.41 process CPU/wall 1.99967 to 1.99992
+  memory some pressure % of elapsed 0 to 0
+  cpu some pressure % of elapsed 0.0128463 to 0.0157568
+  io some pressure % of elapsed 0 to 7.4677e-05
+game-relative 4 QPS 46056.5 to 46109.6 max/min - 1 % 0.12 process CPU/wall 3.99745 to 3.99843
+  memory some pressure % of elapsed 0 to 0
+  cpu some pressure % of elapsed 0.442895 to 0.562782
+  io some pressure % of elapsed 0 to 0.0819766
+fresh bp 4-worker candidate QPS ratios 4.68954 to 4.7504 rival CPU ratios 4.67966 to 4.73927
+fresh compact-lto 4-worker candidate QPS ratios 2.56571 to 2.57203 rival CPU ratios 2.56705 to 2.57226
+game bp 4-worker candidate QPS ratios 1.47229 to 1.48438 rival CPU ratios 1.46308 to 1.47346
+game compact-lto 4-worker candidate QPS ratios 0.737459 to 0.745337 rival CPU ratios 0.736828 to 0.745286

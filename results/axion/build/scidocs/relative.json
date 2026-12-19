@@ -1,0 +1,15 @@
+{
+  "prepared": "57da066288fceaf22a8fa10d97c1e52b6f010429349c560b0ce3e7f45622d380",
+  "source": "c399ad3b40ca08b889f8aafedf70cb8c751145270bf4970c5ba510165c04c95b",
+  "binary": "4b579268fbd3c569beded436b1419f3dbfb9c3294be55e1455d84d067baf0a58",
+  "flags": [
+    "-mcpu=native",
+    "-std=c++20",
+    "-O3",
+    "-ffp-contract=off",
+    "-fno-fast-math",
+    "-Wall",
+    "-Wextra",
+    "-ldl"
+  ]
+}

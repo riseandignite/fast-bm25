@@ -1,0 +1,47 @@
+{
+  "cutoff": 48000,
+  "documents": 1000000,
+  "files": {
+    "A.bin": "6f81cec9f590f119f0fb7099bb210a294fff6914a57bb2d2148013e5bd28e2f8",
+    "B.bin": "14a1864c4e05af8e344be4560e7326ce15664e5135e12ef95778520c3b5bac27",
+    "C.bin": "bcc116710be5e180225f78e7c6c79f400042b648924b2ec06c4e84754e129283",
+    "D.bin": "13a820857d2ea79543e16024546518bd28a78a599132dcdf66c521532ae135e6",
+    "df.tsv": "c338766a54a20d536fd9920a9374a794a090392d7462c18bd308dfb19a1fd586",
+    "features.json": "2dfe2385c9ad7d8527ae4fb1446346c8ff36eca8b6738cd4612e1fc19fdf799f",
+    "queries.bin": "f85cbf5ac68b6070c218ad7dde3a7b22d892d931781d44573cfb41fb22d5ada6",
+    "singleton.json": "b4e15149ca7dcad03c11df1279a112f292f891a5b11afdde519064b3fd94f19e",
+    "text.bin": "42e28c8523cb84a191995a74b188d4ee048801dedf5b568755958b688a87c19b"
+  },
+  "name": "wiki",
+  "nonempty": 999986,
+  "panels": [
+    [
+      "nq",
+      3610,
+      47911217
+    ],
+    [
+      "mixed",
+      2302,
+      991217
+    ],
+    [
+      "fresh",
+      2000,
+      191227
+    ],
+    [
+      "absent",
+      64,
+      191229
+    ],
+    [
+      "singleton",
+      64,
+      191230
+    ]
+  ],
+  "query_terms": 10155,
+  "questions": 8040,
+  "tokens": 60550778
+}

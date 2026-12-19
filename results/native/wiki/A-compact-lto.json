@@ -1,0 +1,61 @@
+{
+  "binaries": {
+    "infino-lto": "f3884b3dfe161dc68e70c332b620f61741ab582500334101d2e328d5fc48c7cf"
+  },
+  "clock_sha256": "5f45ef75c914d3cdefbd894bc1f700b4f673006ee14b42ba0c7fd2d06857ac35",
+  "collection": "wiki",
+  "engine": "compact-lto",
+  "order": "A",
+  "process_ns": 26365966750,
+  "response_sha256": "150637369e54eb6497e44b5f834f6c5b22792d5f3186f965588b41eb3a4f4f13",
+  "samples": {
+    "end": {
+      "cycles": 110643794295,
+      "elapsed": 26360203583,
+      "footprint": 153814024,
+      "instructions": 363555817967,
+      "p_cycles": 110317826879,
+      "p_instructions": 362875646510,
+      "p_system": 10228823,
+      "p_user": 619463152,
+      "pageins": 0,
+      "peak": 568771616,
+      "read_bytes": 1728512,
+      "resident": 723566592,
+      "system": 10252247,
+      "user": 622184595,
+      "write_bytes": 1355821056
+    },
+    "start": {
+      "cycles": 68807512529,
+      "elapsed": 16320105708,
+      "footprint": 153814024,
+      "instructions": 215815118919,
+      "p_cycles": 68559356413,
+      "p_instructions": 215343386857,
+      "p_system": 9984072,
+      "p_user": 379410462,
+      "pageins": 0,
+      "peak": 568771616,
+      "read_bytes": 1728512,
+      "resident": 723566592,
+      "system": 10005546,
+      "user": 381481762,
+      "write_bytes": 1355821056
+    }
+  },
+  "sha256": "5876ded69624bf84d0caaacb4fcb47cae81aa0c989dfaf868f7b913b51634cd3",
+  "stdout": {
+    "df_checked": "10155",
+    "index_bytes": "81433464",
+    "index_ns": "8812535666",
+    "map_payload_bytes": "4000004",
+    "moved": "999998",
+    "nonempty": "999986",
+    "tokens": "60550778"
+  },
+  "timebase": [
+    125,
+    3
+  ]
+}

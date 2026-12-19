@@ -1,0 +1,321 @@
+{
+  "binaries": {
+    "bp": {
+      "BPMillion$Schedule.class": "cf5644cb49f81d6d3fb0b6f6ac607849173a43ceb4464859b2e8a3a3c1146fe1",
+      "BPMillion$Snapshot.class": "ac00e1b55ec75c9b9c057269d148a051111ed61f8085b5705ec03da9a5356342",
+      "BPMillion$Tokens.class": "51660fc8a2aed10f7ecdfbccd3c30f2b442d49f55cf95ec078fcb627dbe252ed",
+      "BPMillion.class": "6469cca81634e553177a2004669bcf269f0d0e7e5bfdb55be4e8842d2e1511f7",
+      "lucene-core-10.6.1.jar": "13a83b0285b887009bc9f5c02bef91638bf762dc43a74b612cb0cbcc8fe9606c",
+      "lucene-misc-10.6.1.jar": "8d1aa95bb3ab8417fe0b9835349acf5495b7009b31a9cb0c5af667221f0934d1"
+    },
+    "compact-lto": {
+      "infino-lto": "3d130b292d19e321bd9ee48431f8576c9d20af207c99480e714187829af273c0"
+    },
+    "relative": {
+      "relative": "baf247db24595236f4c44c968a69b0f11435132d23d34549de3948069881ae76"
+    }
+  },
+  "jobs": [
+    {
+      "cmd": [
+        "$BASE/shared/work/bin/wiki/relative",
+        "$BASE/shared/work/data/text.bin",
+        "$BASE/plans/fresh/queries.bin",
+        "$BASE/plans/fresh/A.bin",
+        "pair",
+        "hits.bin"
+      ],
+      "engine": "relative",
+      "panel": "fresh",
+      "tag": "fresh-relative"
+    },
+    {
+      "cmd": [
+        "$BASE/shared/work/bin/infino-lto",
+        "$BASE/shared/work/data/text.bin",
+        "$BASE/plans/fresh/queries.bin",
+        "$BASE/plans/fresh/A.bin",
+        "hits.bin",
+        "1000000",
+        "60550778",
+        "$BASE/shared/work/data/wiki/df.tsv",
+        "compact"
+      ],
+      "engine": "compact-lto",
+      "panel": "fresh",
+      "tag": "fresh-compact-lto"
+    },
+    {
+      "cmd": [
+        "$BASE/jdk-27.0.1.1/bin/java",
+        "-Xmx1408m",
+        "-Xms512m",
+        "--add-modules",
+        "jdk.incubator.vector",
+        "--enable-native-access=ALL-UNNAMED",
+        "-Djava.util.logging.config.file=$BASE/shared/bench/java/logging.properties",
+        "-Dorg.apache.lucene.vectorization.upperJavaFeatureVersion=27",
+        "-Xlog:gc=info,jit+compilation=debug:file=vm.log:uptime,level,tags",
+        "-cp",
+        "$BASE/shared/work/bin/10.6.1:$BASE/shared/work/jars/lucene-core-10.6.1.jar:$BASE/shared/work/jars/lucene-misc-10.6.1.jar",
+        "BPMillion",
+        "$BASE/shared/work/data/text.bin",
+        "$BASE/plans/fresh/queries.bin",
+        "$BASE/plans/fresh/A.bin",
+        "hits.bin",
+        "$BASE/shared/work/data/wiki/df.tsv",
+        "60550778",
+        "1000000",
+        "20000"
+      ],
+      "engine": "bp",
+      "panel": "fresh",
+      "tag": "fresh-bp"
+    },
+    {
+      "cmd": [
+        "$BASE/jdk-27.0.1.1/bin/java",
+        "-Xmx1408m",
+        "-Xms512m",
+        "--add-modules",
+        "jdk.incubator.vector",
+        "--enable-native-access=ALL-UNNAMED",
+        "-Djava.util.logging.config.file=$BASE/shared/bench/java/logging.properties",
+        "-Dorg.apache.lucene.vectorization.upperJavaFeatureVersion=27",
+        "-Xlog:gc=info,jit+compilation=debug:file=vm.log:uptime,level,tags",
+        "-cp",
+        "$BASE/shared/work/bin/10.6.1:$BASE/shared/work/jars/lucene-core-10.6.1.jar:$BASE/shared/work/jars/lucene-misc-10.6.1.jar",
+        "BPMillion",
+        "$BASE/shared/work/data/text.bin",
+        "$BASE/plans/game/queries.bin",
+        "$BASE/plans/game/A.bin",
+        "hits.bin",
+        "$BASE/shared/work/data/wiki/df.tsv",
+        "60550778",
+        "1000000",
+        "20000"
+      ],
+      "engine": "bp",
+      "panel": "game",
+      "tag": "game-bp"
+    },
+    {
+      "cmd": [
+        "$BASE/shared/work/bin/infino-lto",
+        "$BASE/shared/work/data/text.bin",
+        "$BASE/plans/game/queries.bin",
+        "$BASE/plans/game/A.bin",
+        "hits.bin",
+        "1000000",
+        "60550778",
+        "$BASE/shared/work/data/wiki/df.tsv",
+        "compact"
+      ],
+      "engine": "compact-lto",
+      "panel": "game",
+      "tag": "game-compact-lto"
+    },
+    {
+      "cmd": [
+        "$BASE/shared/work/bin/wiki/relative",
+        "$BASE/shared/work/data/text.bin",
+        "$BASE/plans/game/queries.bin",
+        "$BASE/plans/game/A.bin",
+        "pair",
+        "hits.bin"
+      ],
+      "engine": "relative",
+      "panel": "game",
+      "tag": "game-relative"
+    }
+  ],
+  "phase1_layout_lock": "b54a4cbec7eaf23ac33085789dc24bb5a2dd556bfd5df191506dfb20663e7063",
+  "plans": {
+    "fresh-bp": {
+      "plan": "2aac45da1e9d47658d0fbc98c73cee6ed79480940da7db62dfb9007eb5a6e306",
+      "query": "6b5dd2054eba30b64e83f3c5253abda5f62617c6bbec9d5a70709d202a6f17c8",
+      "ref": "af79a7cb25c84afaad236850e5457ecd8b1e44d6c2c3eea8f02694d373f7fb18",
+      "warm": "1e4cd56a576ed1aa73916a35417d5cc245689d50ae36ce61142c82ca98ae3df9"
+    },
+    "fresh-compact-lto": {
+      "plan": "06d281f3a2d3fb7d4a7c8a4ff3e1c9e28e98c30236b49bcfb19b5121fa399502",
+      "query": "6b5dd2054eba30b64e83f3c5253abda5f62617c6bbec9d5a70709d202a6f17c8",
+      "ref": "9e2d2346f2d3791289fecabc1a54638188091d0267a7c1dce579cf7a56cab3c5",
+      "warm": "1e4cd56a576ed1aa73916a35417d5cc245689d50ae36ce61142c82ca98ae3df9"
+    },
+    "fresh-relative": {
+      "plan": "ef4a2c28348fabb258aa3fc73426e43f5a3640231fa98aa98326c5ad3aa2aff7",
+      "query": "6b5dd2054eba30b64e83f3c5253abda5f62617c6bbec9d5a70709d202a6f17c8",
+      "ref": "a39eb9d7d5b9cb92718a2d2c0676c01358bfc75afd2347cef6e1ff8c53cc02a9",
+      "warm": "1e4cd56a576ed1aa73916a35417d5cc245689d50ae36ce61142c82ca98ae3df9"
+    },
+    "game-bp": {
+      "plan": "6f8d4c9e6b62e345c34547e3c70b5317b1106727c6c3a86dcafe126dcf5ca28f",
+      "query": "952f6f9af3e609e6fddf99b31ab95de0616706bdd5de2738820feeb8e595f729",
+      "ref": "57ba6a26c53b424d16cd997824f0ed717f8f3defcb8ff1f7ed71cac88673ff6e",
+      "warm": "86b87bb31d357a2e4bcd22db7175ec9eeda3f75378e90a09eb7573c65e181323"
+    },
+    "game-compact-lto": {
+      "plan": "9f21f17147f999ff1a9aa224a135a5e32b7bbd408cdb6339615871fb934eee4a",
+      "query": "952f6f9af3e609e6fddf99b31ab95de0616706bdd5de2738820feeb8e595f729",
+      "ref": "7e5e7c61f5064a44db1fbc23059065f2bd6b194fac64b3f7c5fc329fdc4cdb54",
+      "warm": "86b87bb31d357a2e4bcd22db7175ec9eeda3f75378e90a09eb7573c65e181323"
+    },
+    "game-relative": {
+      "plan": "663a4ed7e105e854fc76b05fbd117697aef55027ce5fe9cd768043e534c635e8",
+      "query": "952f6f9af3e609e6fddf99b31ab95de0616706bdd5de2738820feeb8e595f729",
+      "ref": "21157ed9976ca368c119ad7e385a4fd4e53fbbbf86b0fd6a62a56983c85fd69f",
+      "warm": "86b87bb31d357a2e4bcd22db7175ec9eeda3f75378e90a09eb7573c65e181323"
+    }
+  },
+  "windows": {
+    "fresh": [
+      {
+        "callers": 1,
+        "count": 32000,
+        "order_sha256": "17104678ccfc8996209d4aae3f270f4f25f562aaab87a68d899e56098de6f905",
+        "round": 0
+      },
+      {
+        "callers": 2,
+        "count": 32000,
+        "order_sha256": "17104678ccfc8996209d4aae3f270f4f25f562aaab87a68d899e56098de6f905",
+        "round": 0
+      },
+      {
+        "callers": 4,
+        "count": 32000,
+        "order_sha256": "17104678ccfc8996209d4aae3f270f4f25f562aaab87a68d899e56098de6f905",
+        "round": 0
+      },
+      {
+        "callers": 1,
+        "count": 32000,
+        "order_sha256": "4c280c4ec97674e615a9fb6c18f56f9ffff700dc6bebfa9247bc26914c1d3809",
+        "round": 1
+      },
+      {
+        "callers": 2,
+        "count": 32000,
+        "order_sha256": "4c280c4ec97674e615a9fb6c18f56f9ffff700dc6bebfa9247bc26914c1d3809",
+        "round": 1
+      },
+      {
+        "callers": 4,
+        "count": 32000,
+        "order_sha256": "4c280c4ec97674e615a9fb6c18f56f9ffff700dc6bebfa9247bc26914c1d3809",
+        "round": 1
+      },
+      {
+        "callers": 2,
+        "count": 32000,
+        "order_sha256": "87b776dbd251bb8af7571f19fff67415eed0b849521ed52b77a34945f62b02e9",
+        "round": 2
+      },
+      {
+        "callers": 4,
+        "count": 32000,
+        "order_sha256": "87b776dbd251bb8af7571f19fff67415eed0b849521ed52b77a34945f62b02e9",
+        "round": 2
+      },
+      {
+        "callers": 1,
+        "count": 32000,
+        "order_sha256": "87b776dbd251bb8af7571f19fff67415eed0b849521ed52b77a34945f62b02e9",
+        "round": 2
+      },
+      {
+        "callers": 4,
+        "count": 32000,
+        "order_sha256": "3d74719de35eb399fe351572235b9a7ba6a1a90a580c30161715804e5df65f94",
+        "round": 3
+      },
+      {
+        "callers": 1,
+        "count": 32000,
+        "order_sha256": "3d74719de35eb399fe351572235b9a7ba6a1a90a580c30161715804e5df65f94",
+        "round": 3
+      },
+      {
+        "callers": 2,
+        "count": 32000,
+        "order_sha256": "3d74719de35eb399fe351572235b9a7ba6a1a90a580c30161715804e5df65f94",
+        "round": 3
+      }
+    ],
+    "game": [
+      {
+        "callers": 1,
+        "count": 120800,
+        "order_sha256": "0ff4bb8ed0b24ba344f0961e84a62b772e568cbc5c12cd388572d9ed9d96c00a",
+        "round": 0
+      },
+      {
+        "callers": 2,
+        "count": 120800,
+        "order_sha256": "0ff4bb8ed0b24ba344f0961e84a62b772e568cbc5c12cd388572d9ed9d96c00a",
+        "round": 0
+      },
+      {
+        "callers": 4,
+        "count": 120800,
+        "order_sha256": "0ff4bb8ed0b24ba344f0961e84a62b772e568cbc5c12cd388572d9ed9d96c00a",
+        "round": 0
+      },
+      {
+        "callers": 1,
+        "count": 120800,
+        "order_sha256": "71ea1279ba1f5a6f7c4916af6811eab767eb5b72455a325b42bee14bb616ff67",
+        "round": 1
+      },
+      {
+        "callers": 2,
+        "count": 120800,
+        "order_sha256": "71ea1279ba1f5a6f7c4916af6811eab767eb5b72455a325b42bee14bb616ff67",
+        "round": 1
+      },
+      {
+        "callers": 4,
+        "count": 120800,
+        "order_sha256": "71ea1279ba1f5a6f7c4916af6811eab767eb5b72455a325b42bee14bb616ff67",
+        "round": 1
+      },
+      {
+        "callers": 2,
+        "count": 120800,
+        "order_sha256": "363beaced01ac502c3abf15e0f98414329bf0a592faca12b9d627ae1a04b2f34",
+        "round": 2
+      },
+      {
+        "callers": 4,
+        "count": 120800,
+        "order_sha256": "363beaced01ac502c3abf15e0f98414329bf0a592faca12b9d627ae1a04b2f34",
+        "round": 2
+      },
+      {
+        "callers": 1,
+        "count": 120800,
+        "order_sha256": "363beaced01ac502c3abf15e0f98414329bf0a592faca12b9d627ae1a04b2f34",
+        "round": 2
+      },
+      {
+        "callers": 4,
+        "count": 120800,
+        "order_sha256": "c36d2b47f678407a5cf8b580218ca3d2d6022b5738dab07747191d1fd14b9a81",
+        "round": 3
+      },
+      {
+        "callers": 1,
+        "count": 120800,
+        "order_sha256": "c36d2b47f678407a5cf8b580218ca3d2d6022b5738dab07747191d1fd14b9a81",
+        "round": 3
+      },
+      {
+        "callers": 2,
+        "count": 120800,
+        "order_sha256": "c36d2b47f678407a5cf8b580218ca3d2d6022b5738dab07747191d1fd14b9a81",
+        "round": 3
+      }
+    ]
+  }
+}

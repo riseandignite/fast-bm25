@@ -1,0 +1,19 @@
+{
+  "name": "nq",
+  "documents": 1000000,
+  "tokens": 60550778,
+  "questions": 3610,
+  "panels": [
+    [
+      "nq",
+      3610,
+      47911217
+    ]
+  ],
+  "files": {
+    "A.bin": "0e550f8e2a3c8c8f9d135e6685987be6729c6ced5c5587936b3ee7223531306b",
+    "B.bin": "ae96866d66e6cc6801287f14a3cdd40998047c5385a95154956eb15bbe4e3926",
+    "queries.bin": "8b3b268580d0079b36627406494b5f8768bec2e9c8970e8409abde872e21d4f5",
+    "text.bin": "42e28c8523cb84a191995a74b188d4ee048801dedf5b568755958b688a87c19b"
+  }
+}

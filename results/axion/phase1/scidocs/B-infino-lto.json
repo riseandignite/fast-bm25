@@ -1,0 +1,143 @@
+{
+  "binaries": {
+    "infino-lto": "0cf8fa31170f054a94f214839d7acd35d8795646ff10bdc1bfe5b36566c4a13b"
+  },
+  "clock_sha256": "86612994a4cefebb2bf80b7e3ac56beec747a2808475334603665805b70a14b7",
+  "collection": "scidocs",
+  "engine": "infino-lto",
+  "order": "B",
+  "process_ns": 769562073,
+  "response_sha256": "5bd4f551bd95907c99ccdb026412e748369583d5d803be18de96875e55f2114b",
+  "samples": {
+    "end": {
+      "cgroup_cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nice_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 0,
+        "nr_throttled": 0,
+        "system_usec": 7376864,
+        "throttled_usec": 0,
+        "usage_usec": 467376066,
+        "user_usec": 459999202
+      },
+      "cpu_max": "max 100000",
+      "elapsed": 767570459,
+      "hz": 100,
+      "minor_faults": 819,
+      "monotonic_ns": 294265460,
+      "pageins": 0,
+      "peak_rss": 129368064,
+      "pressure": {
+        "cpu": "some avg10=0.02 avg60=0.02 avg300=0.17 total=11809261\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+        "io": "some avg10=0.05 avg60=0.05 avg300=0.20 total=8679388\nfull avg10=0.05 avg60=0.05 avg300=0.20 total=7841248",
+        "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=0\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0"
+      },
+      "private": 127627264,
+      "process_cpu_ns": 765009862,
+      "pss": 127753216,
+      "resident": 129368064,
+      "smaps_bytes": {
+        "Private_Clean": 10223616,
+        "Private_Dirty": 117403648,
+        "Pss": 127753216,
+        "Pss_Anon": 117403648,
+        "Pss_File": 10349568,
+        "Rss": 129368064,
+        "Swap": 0
+      },
+      "status_bytes": {
+        "RssAnon": 117403648,
+        "RssFile": 11964416,
+        "VmHWM": 129368064,
+        "VmRSS": 129368064,
+        "VmSwap": 0
+      },
+      "system_cpu_ticks": [
+        166104,
+        0,
+        6273,
+        195212,
+        2415,
+        0,
+        5,
+        0
+      ],
+      "system_ticks": 1,
+      "threads": 2,
+      "user_ticks": 75
+    },
+    "start": {
+      "cgroup_cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nice_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 0,
+        "nr_throttled": 0,
+        "system_usec": 7376864,
+        "throttled_usec": 0,
+        "usage_usec": 467081070,
+        "user_usec": 459704206
+      },
+      "cpu_max": "max 100000",
+      "elapsed": 472836100,
+      "hz": 100,
+      "minor_faults": 819,
+      "monotonic_ns": 0,
+      "pageins": 0,
+      "peak_rss": 129368064,
+      "pressure": {
+        "cpu": "some avg10=0.02 avg60=0.02 avg300=0.17 total=11809248\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+        "io": "some avg10=0.05 avg60=0.05 avg300=0.20 total=8679388\nfull avg10=0.05 avg60=0.05 avg300=0.20 total=7841248",
+        "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=0\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0"
+      },
+      "private": 127627264,
+      "process_cpu_ns": 470803539,
+      "pss": 127753216,
+      "resident": 129368064,
+      "smaps_bytes": {
+        "Private_Clean": 10223616,
+        "Private_Dirty": 117403648,
+        "Pss": 127753216,
+        "Pss_Anon": 117403648,
+        "Pss_File": 10349568,
+        "Rss": 129368064,
+        "Swap": 0
+      },
+      "status_bytes": {
+        "RssAnon": 117403648,
+        "RssFile": 11964416,
+        "VmHWM": 129368064,
+        "VmRSS": 129368064,
+        "VmSwap": 0
+      },
+      "system_cpu_ticks": [
+        166074,
+        0,
+        6273,
+        195123,
+        2415,
+        0,
+        5,
+        0
+      ],
+      "system_ticks": 1,
+      "threads": 2,
+      "user_ticks": 45
+    }
+  },
+  "sha256": "3f232dd3adfc5772fb2f71cea2cc4e015c5a231ff855d07afdfb25a6df9f7a79",
+  "stdout": {
+    "df_checked": "3197",
+    "index_bytes": "4771429",
+    "index_ns": "244981231",
+    "nonempty": "25657",
+    "tokens": "4673723"
+  },
+  "timebase": [
+    1,
+    1
+  ]
+}

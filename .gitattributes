@@ -1,0 +1,4 @@
+# The archived checksums cover original newlines and binary records.
+* -text
+*.u32le binary
+*.gz binary

@@ -1,0 +1,26 @@
+{
+  "architecture": "arm64",
+  "build": "25G83",
+  "calibration": {
+    "apple_timebase": [
+      125,
+      3
+    ],
+    "checksum": 92000029,
+    "mach_to_process_clock": 1.00047,
+    "min_observed_increment_ns": 41,
+    "process_ns": 54305000
+  },
+  "cargo": "cargo 1.95.0 (f2d3ce0bd)",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+  "cpu": "Apple M4",
+  "efficiency_cores": 6,
+  "java": "openjdk version \"27.0.1.1\"\nOpenJDK Runtime Environment (build 27.0.1.1+4-22)\nOpenJDK 64-Bit Server VM (build 27.0.1.1+4-22, mixed mode, sharing)",
+  "javac": "javac 27.0.1.1",
+  "macos": "26.6.2",
+  "memory": 17179869184,
+  "performance_cores": 4,
+  "python": "3.14.7",
+  "rust": "rustc 1.95.0 (59807616e)",
+  "system": "Darwin"
+}

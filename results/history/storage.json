@@ -1,0 +1,13 @@
+{
+  "base_entries": 4375582,
+  "sparse": 3526394,
+  "original_postings": 15347018,
+  "split_postings": 16451422,
+  "original_image": 74121216,
+  "split_image": 75218944,
+  "original_escapes": 27183,
+  "original_hash": "66f3e14e3f4e33c2961f7d3bffe6baba7c243ddbad273b2da3435627769adf03",
+  "fits_spare": 3526301,
+  "raised": 80225,
+  "small_escapes": 23350
+}

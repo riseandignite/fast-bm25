@@ -1,0 +1,240 @@
+{
+  "adaptive": {
+    "binary": "6f28533d26cd92724b0163f638bdc021b7988eaa8956d3756ba406a3f9f4d7c0",
+    "flags": [
+      "-mcpu=native",
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-fno-fast-math",
+      "-Wall",
+      "-Wextra"
+    ],
+    "prepared": "2217039619b0777735ee19ef95118b0814cc086c5ed47e2688d9a22e3bde2fa7",
+    "source": "3bbafa5b00ac2aca03bc0096c8e54493292321f5a7d54a17b11a87aec530d976"
+  },
+  "basic": {
+    "binary": "dc61583bfb8207398f790fc2003b53a293344ea4c5e95ba74053695e08854b22",
+    "flags": [
+      "-mcpu=native",
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-fno-fast-math",
+      "-Wall",
+      "-Wextra"
+    ],
+    "prepared": "6e5a52daf6b95923d40be5fe42a4195adbde7ccac9e43d0dde262dac9a792e2b",
+    "source": "02e6ca94e45edaa730fcb4e11e3d612968b8a2ab51626d439a8cb7afa7da449d"
+  },
+  "early": {
+    "binary": "f4e05da3055c234e75c8f8959d2f21a37916d601baaf095a803aea49940a1aff",
+    "flags": [
+      "-mcpu=native",
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-fno-fast-math",
+      "-Wall",
+      "-Wextra"
+    ],
+    "prepared": "0fa5b852d85c3b3b632c81001458d373304fbe19f1cd4c206ce5784935479ec7",
+    "source": "5812a92e38d1ac7919f162c9dbafa0bd30268a95590f41f95d5d1bf890a13cb5"
+  },
+  "equal": {
+    "binary": "7a58600957b37c309823d4df195f27129e2b38ace12084f2cf9d5b58feeb6db9",
+    "flags": [
+      "-mcpu=native",
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-fno-fast-math",
+      "-Wall",
+      "-Wextra"
+    ],
+    "prepared": "0fa5b852d85c3b3b632c81001458d373304fbe19f1cd4c206ce5784935479ec7",
+    "source": "5812a92e38d1ac7919f162c9dbafa0bd30268a95590f41f95d5d1bf890a13cb5"
+  },
+  "fixed": {
+    "binary": "78ae6ca5662faa91155b8e9c1623e6b41ace7e40f93d2d1ecf7b4cd252cbaf50",
+    "flags": [
+      "-mcpu=native",
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-fno-fast-math",
+      "-Wall",
+      "-Wextra"
+    ],
+    "prepared": "89d1aa5e2729c644b91a9bee2676d533586f01d13f8ca0d1d41f0a63348851ae",
+    "source": "44a9614a5f4f64ac26f4926e9e8faa857088de1705f052b79dce0a24b74fa2fc"
+  },
+  "fused": {
+    "binary": "605fcd004b5b1d95b50badc408b4c2ea09062385005c7f8a904c5f5ad6044615",
+    "flags": [
+      "-mcpu=native",
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-fno-fast-math",
+      "-Wall",
+      "-Wextra"
+    ],
+    "prepared": "bcee9d2f00fd725ee7626b1be69324f11ef9ddc9152334b65a11c4fd4a248264",
+    "source": "0a6e627e24e7e2062c19942f3a73ea14e96585f32cb6f907a2ea8eb13d55bd2d"
+  },
+  "high": {
+    "binary": "dbd5b5a8896dc3b0525f9e6befaa955e46e106f168c880ace82007aca21ef7e3",
+    "flags": [
+      "-mcpu=native",
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-fno-fast-math",
+      "-Wall",
+      "-Wextra"
+    ],
+    "prepared": "49e196fcc9620faf1d33ba1d1fdc815af08f7986275357f4fa75bd04ce549996",
+    "source": "410ff9e30eee994e66071d861ee2a54bd831d67e1dfef58949b7b81e22535f40"
+  },
+  "larger": {
+    "binary": "ec8cde9c7477cc40537459f1be94423d268899abb6c98dd1820dbd9248130df1",
+    "flags": [
+      "-mcpu=native",
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-fno-fast-math",
+      "-Wall",
+      "-Wextra"
+    ],
+    "prepared": "d852ea77b509edaa99132b996d9bc14399a11ff9f041c901d6b8941bc7b092da",
+    "source": "ac04e7fd9c29f0fe013b92942a2dd6ad184f715ddd60864a2606b11486ed8360"
+  },
+  "one": {
+    "binary": "0f5ff94eff88eb160b9b5c9da68736371c3ed242d9a83c87a1dbfb23e91895d3",
+    "flags": [
+      "-mcpu=native",
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-fno-fast-math",
+      "-Wall",
+      "-Wextra"
+    ],
+    "prepared": "0fa5b852d85c3b3b632c81001458d373304fbe19f1cd4c206ce5784935479ec7",
+    "source": "5812a92e38d1ac7919f162c9dbafa0bd30268a95590f41f95d5d1bf890a13cb5"
+  },
+  "packed": {
+    "binary": "444f9ca06e968390aee9d302cccc9245bc0178132d62b0922917c15222a0a82e",
+    "flags": [
+      "-mcpu=native",
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-fno-fast-math",
+      "-Wall",
+      "-Wextra"
+    ],
+    "prepared": "0fa5b852d85c3b3b632c81001458d373304fbe19f1cd4c206ce5784935479ec7",
+    "source": "5812a92e38d1ac7919f162c9dbafa0bd30268a95590f41f95d5d1bf890a13cb5"
+  },
+  "pair": {
+    "binary": "63d7247268cb2eb00defe2adc29a35ba87f3382b7dedf84142f4b472e37785ea",
+    "flags": [
+      "-mcpu=native",
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-fno-fast-math",
+      "-Wall",
+      "-Wextra"
+    ],
+    "prepared": "0fa5b852d85c3b3b632c81001458d373304fbe19f1cd4c206ce5784935479ec7",
+    "source": "5812a92e38d1ac7919f162c9dbafa0bd30268a95590f41f95d5d1bf890a13cb5"
+  },
+  "relative": {
+    "binary": "0e3e7ca5bfe23bd988af734989af99bd04534b84adfb24abc62ec17baa00347b",
+    "flags": [
+      "-mcpu=native",
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-fno-fast-math",
+      "-Wall",
+      "-Wextra"
+    ],
+    "prepared": "1cbac3de4903e37fb917b1de1dd2d4eab2ae3847b5afce498e3f50002a572a9c",
+    "source": "2f6ac69e3c4c163aa788c20e3751213a2f8b43e5b10734b1178a129592e7a07f"
+  },
+  "separate": {
+    "binary": "e4be76a1d44e0d1b5423d96c3608fda7682e54880cde9ed98bff7d1e43323f3a",
+    "flags": [
+      "-mcpu=native",
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-fno-fast-math",
+      "-Wall",
+      "-Wextra"
+    ],
+    "prepared": "1ad6b5def998c1c4f264d59c992dcae73230d2a04b4c5294d609701efd24ef89",
+    "source": "94d810e9003ba6323e62d3121ebc3bffb3a99e49c4a4ca4936d22310c92d5fa1"
+  },
+  "small": {
+    "binary": "0bbab3d99664835fc0b0637a670e43f13a8bbaecb8c600d56644f3a3a34c3a02",
+    "flags": [
+      "-mcpu=native",
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-fno-fast-math",
+      "-Wall",
+      "-Wextra"
+    ],
+    "prepared": "f889605a5e729ceddea54322d4825a924ab7e70222c1c21e8f799060cd419acf",
+    "source": "9f5d81ca687e3c5ef29eb3cefce79af24bb39b1ed5ed7732a5d0813fa15b058f"
+  },
+  "small-high": {
+    "binary": "b880ff7ca4643e35bd36c561f66a37956f7b4793d8825e514a08e8390cf92bd8",
+    "flags": [
+      "-mcpu=native",
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-fno-fast-math",
+      "-Wall",
+      "-Wextra"
+    ],
+    "prepared": "d108713623622d26ff76df80f4fbde957931f84f74c1bb77646808ff5cfcad0e",
+    "source": "495bb964652d78edcb468fa23d61bef8f23322313342ca4b5a82291e87784de7"
+  },
+  "trans-equal": {
+    "binary": "2fe4c4d751affcb7608941963fa4412f2a6553f37dcab60f26ebc445cfc973d2",
+    "flags": [
+      "-mcpu=native",
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-fno-fast-math",
+      "-Wall",
+      "-Wextra"
+    ],
+    "prepared": "8c7b060549a71d470d07354649b10e6fbb457f7152ca8aaf5479d4d5003bacb0",
+    "source": "5f5a677b4a6c9ca70bf0081e20cef6f9c1f16eae98e25576160499400a491a18"
+  },
+  "transpose": {
+    "binary": "37952386f2cdc6238708d621dfe3ff97671b22965d9ff1c291e010593782b8dc",
+    "flags": [
+      "-mcpu=native",
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-fno-fast-math",
+      "-Wall",
+      "-Wextra"
+    ],
+    "prepared": "8c7b060549a71d470d07354649b10e6fbb457f7152ca8aaf5479d4d5003bacb0",
+    "source": "5f5a677b4a6c9ca70bf0081e20cef6f9c1f16eae98e25576160499400a491a18"
+  }
+}

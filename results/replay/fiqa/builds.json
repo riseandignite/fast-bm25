@@ -1,0 +1,44 @@
+{
+  "fixed": {
+    "binary": "59988db5c647ebd5929d0c55618163cec17df3059e68513808701c6c1a6ec28d",
+    "flags": [
+      "-mcpu=native",
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-fno-fast-math",
+      "-Wall",
+      "-Wextra"
+    ],
+    "prepared": "7dd25e4764302559e17074a25640545d832936f1196cd610af0dce3481a3e757",
+    "source": "2c165555136d71d4ccb2ed107cddb6cd7d0d85071413d9a8e3a776d1e5661480"
+  },
+  "pair": {
+    "binary": "1f721ad5c024ecc1cb4692f033a8d9e21408ccaf97173e40f0d564d86f34fdd0",
+    "flags": [
+      "-mcpu=native",
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-fno-fast-math",
+      "-Wall",
+      "-Wextra"
+    ],
+    "prepared": "ae91ffa35937b12197b11462dff5b7a3827dcb673c80293bb3d7ac41714bddcd",
+    "source": "9ef6a929557472f1763548caa1e849494428567c30726bbb976888a8d48c13e8"
+  },
+  "relative": {
+    "binary": "e381c1bc4218b45f186621f8dead28273ab5174a702a86f1c5b509f09dfd0531",
+    "flags": [
+      "-mcpu=native",
+      "-std=c++20",
+      "-O3",
+      "-ffp-contract=off",
+      "-fno-fast-math",
+      "-Wall",
+      "-Wextra"
+    ],
+    "prepared": "f9ca927765c89787abff4d366722b722ed6d75bac45e3163c128f9e4c65e3e9f",
+    "source": "1713c33d269ce18d008cd633417199fa6077cfec21441c500c093501812dc235"
+  }
+}

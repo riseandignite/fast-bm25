@@ -1,0 +1,86 @@
+{
+  "binaries": {
+    "scidocs": {
+      "bp": {
+        "BPMillion$Schedule.class": "cf5644cb49f81d6d3fb0b6f6ac607849173a43ceb4464859b2e8a3a3c1146fe1",
+        "BPMillion$Snapshot.class": "ac00e1b55ec75c9b9c057269d148a051111ed61f8085b5705ec03da9a5356342",
+        "BPMillion$Tokens.class": "51660fc8a2aed10f7ecdfbccd3c30f2b442d49f55cf95ec078fcb627dbe252ed",
+        "BPMillion.class": "92a09b5ebe2daeda4e6f4238c8504b54c5747207b4fa39100149dfd351359ce3",
+        "lucene-core-10.6.1.jar": "13a83b0285b887009bc9f5c02bef91638bf762dc43a74b612cb0cbcc8fe9606c",
+        "lucene-misc-10.6.1.jar": "8d1aa95bb3ab8417fe0b9835349acf5495b7009b31a9cb0c5af667221f0934d1"
+      },
+      "compact-lto": {
+        "infino-lto": "0cf8fa31170f054a94f214839d7acd35d8795646ff10bdc1bfe5b36566c4a13b"
+      },
+      "infino-lto": {
+        "infino-lto": "0cf8fa31170f054a94f214839d7acd35d8795646ff10bdc1bfe5b36566c4a13b"
+      },
+      "lucene": {
+        "MillionLucene$Schedule.class": "cbf21bb5a4d70437302e5013c5be47d7d1416ba84c3b3cdc5a2ca40961f48e38",
+        "MillionLucene$Snapshot.class": "7faa7590c21f7dbd11a009f0bb59a68ec6ecc4d5b9e229dca62d856b95130af0",
+        "MillionLucene$Tokens.class": "16d8858dd1fd31bc79db22ced49f2d90811d5df263ddea932f992c1920d313cd",
+        "MillionLucene.class": "7bb967a83f2d59aa223b99591aa8e908eca0045de83fa9f2c17f368f657931d6",
+        "lucene-core-10.6.1.jar": "13a83b0285b887009bc9f5c02bef91638bf762dc43a74b612cb0cbcc8fe9606c",
+        "lucene-misc-10.6.1.jar": "8d1aa95bb3ab8417fe0b9835349acf5495b7009b31a9cb0c5af667221f0934d1"
+      },
+      "oracle": {
+        "oracle": "6a81d1b98b3a23cbdb4a3fb6ce72f9e7e018ebe6d4d28501542e06c1f328aebd"
+      },
+      "relative": {
+        "relative": "4b579268fbd3c569beded436b1419f3dbfb9c3294be55e1455d84d067baf0a58"
+      }
+    },
+    "wiki": {
+      "bp": {
+        "BPMillion$Schedule.class": "cf5644cb49f81d6d3fb0b6f6ac607849173a43ceb4464859b2e8a3a3c1146fe1",
+        "BPMillion$Snapshot.class": "ac00e1b55ec75c9b9c057269d148a051111ed61f8085b5705ec03da9a5356342",
+        "BPMillion$Tokens.class": "51660fc8a2aed10f7ecdfbccd3c30f2b442d49f55cf95ec078fcb627dbe252ed",
+        "BPMillion.class": "92a09b5ebe2daeda4e6f4238c8504b54c5747207b4fa39100149dfd351359ce3",
+        "lucene-core-10.6.1.jar": "13a83b0285b887009bc9f5c02bef91638bf762dc43a74b612cb0cbcc8fe9606c",
+        "lucene-misc-10.6.1.jar": "8d1aa95bb3ab8417fe0b9835349acf5495b7009b31a9cb0c5af667221f0934d1"
+      },
+      "compact-lto": {
+        "infino-lto": "0cf8fa31170f054a94f214839d7acd35d8795646ff10bdc1bfe5b36566c4a13b"
+      },
+      "infino-lto": {
+        "infino-lto": "0cf8fa31170f054a94f214839d7acd35d8795646ff10bdc1bfe5b36566c4a13b"
+      },
+      "lucene": {
+        "MillionLucene$Schedule.class": "cbf21bb5a4d70437302e5013c5be47d7d1416ba84c3b3cdc5a2ca40961f48e38",
+        "MillionLucene$Snapshot.class": "7faa7590c21f7dbd11a009f0bb59a68ec6ecc4d5b9e229dca62d856b95130af0",
+        "MillionLucene$Tokens.class": "16d8858dd1fd31bc79db22ced49f2d90811d5df263ddea932f992c1920d313cd",
+        "MillionLucene.class": "7bb967a83f2d59aa223b99591aa8e908eca0045de83fa9f2c17f368f657931d6",
+        "lucene-core-10.6.1.jar": "13a83b0285b887009bc9f5c02bef91638bf762dc43a74b612cb0cbcc8fe9606c",
+        "lucene-misc-10.6.1.jar": "8d1aa95bb3ab8417fe0b9835349acf5495b7009b31a9cb0c5af667221f0934d1"
+      },
+      "oracle": {
+        "oracle": "7cbd3727bf3e3869a483042075298faff966063d39c7c359d92e08967b313c95"
+      },
+      "relative": {
+        "relative": "c8783e32292a736b24b7014a7468b310b9148a7085a6a854b601d7292754f260"
+      }
+    }
+  },
+  "inputs": {
+    "scidocs": "26e82400a5212efc73e0590512cc4ba7da6f0f43398666feec304ba5d8d8395f",
+    "wiki": "b67a363a60f9bc1856b098d22ac8198807889db217c9ca7fdfdb2d701dc4c397"
+  },
+  "machine": "aarch64",
+  "orders": {
+    "A": [
+      "lucene",
+      "relative",
+      "compact-lto",
+      "infino-lto",
+      "bp"
+    ],
+    "B": [
+      "bp",
+      "infino-lto",
+      "compact-lto",
+      "relative",
+      "lucene"
+    ]
+  },
+  "platform": "Linux"
+}

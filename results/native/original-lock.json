@@ -1,0 +1,210 @@
+{
+  "binaries": {
+    "scidocs": {
+      "boost": {
+        "tantivy": "efd7483983507b37044eb56829a3151a33c21eab407a77edb706d834d57fb718"
+      },
+      "bp": {
+        "BPMillion$Schedule.class": "cf5644cb49f81d6d3fb0b6f6ac607849173a43ceb4464859b2e8a3a3c1146fe1",
+        "BPMillion$Snapshot.class": "ac00e1b55ec75c9b9c057269d148a051111ed61f8085b5705ec03da9a5356342",
+        "BPMillion$Tokens.class": "51660fc8a2aed10f7ecdfbccd3c30f2b442d49f55cf95ec078fcb627dbe252ed",
+        "BPMillion.class": "92a09b5ebe2daeda4e6f4238c8504b54c5747207b4fa39100149dfd351359ce3",
+        "lucene-core-10.6.1.jar": "13a83b0285b887009bc9f5c02bef91638bf762dc43a74b612cb0cbcc8fe9606c",
+        "lucene-misc-10.6.1.jar": "8d1aa95bb3ab8417fe0b9835349acf5495b7009b31a9cb0c5af667221f0934d1"
+      },
+      "bp0": {
+        "BPMillion$Schedule.class": "cf5644cb49f81d6d3fb0b6f6ac607849173a43ceb4464859b2e8a3a3c1146fe1",
+        "BPMillion$Snapshot.class": "ac00e1b55ec75c9b9c057269d148a051111ed61f8085b5705ec03da9a5356342",
+        "BPMillion$Tokens.class": "51660fc8a2aed10f7ecdfbccd3c30f2b442d49f55cf95ec078fcb627dbe252ed",
+        "BPMillion.class": "92a09b5ebe2daeda4e6f4238c8504b54c5747207b4fa39100149dfd351359ce3",
+        "lucene-core-10.6.0.jar": "211424f423ff1afeb891095c2142a20a572e545906251f28b8faaa408d01f934",
+        "lucene-misc-10.6.0.jar": "76ef19cea86639c47f527af66ef71ac2fdfc1ec03d266caee3e394aac586f62e"
+      },
+      "compact": {
+        "infino": "31ebc2540d1459e0cadaf92f236e2c66fff5a9521dc4f6751491b636577df932"
+      },
+      "compact-lto": {
+        "infino-lto": "f3884b3dfe161dc68e70c332b620f61741ab582500334101d2e328d5fc48c7cf"
+      },
+      "infino": {
+        "infino": "31ebc2540d1459e0cadaf92f236e2c66fff5a9521dc4f6751491b636577df932"
+      },
+      "infino-lto": {
+        "infino-lto": "f3884b3dfe161dc68e70c332b620f61741ab582500334101d2e328d5fc48c7cf"
+      },
+      "infino101": {
+        "infino101": "7c32bf285084b62243e45d170ee9150d06b7a23d5b56344bfafb54612afe2858"
+      },
+      "lucene": {
+        "MillionLucene$Schedule.class": "cbf21bb5a4d70437302e5013c5be47d7d1416ba84c3b3cdc5a2ca40961f48e38",
+        "MillionLucene$Snapshot.class": "7faa7590c21f7dbd11a009f0bb59a68ec6ecc4d5b9e229dca62d856b95130af0",
+        "MillionLucene$Tokens.class": "16d8858dd1fd31bc79db22ced49f2d90811d5df263ddea932f992c1920d313cd",
+        "MillionLucene.class": "7bb967a83f2d59aa223b99591aa8e908eca0045de83fa9f2c17f368f657931d6",
+        "lucene-core-10.6.1.jar": "13a83b0285b887009bc9f5c02bef91638bf762dc43a74b612cb0cbcc8fe9606c",
+        "lucene-misc-10.6.1.jar": "8d1aa95bb3ab8417fe0b9835349acf5495b7009b31a9cb0c5af667221f0934d1"
+      },
+      "lucene0": {
+        "MillionLucene$Schedule.class": "cbf21bb5a4d70437302e5013c5be47d7d1416ba84c3b3cdc5a2ca40961f48e38",
+        "MillionLucene$Snapshot.class": "7faa7590c21f7dbd11a009f0bb59a68ec6ecc4d5b9e229dca62d856b95130af0",
+        "MillionLucene$Tokens.class": "16d8858dd1fd31bc79db22ced49f2d90811d5df263ddea932f992c1920d313cd",
+        "MillionLucene.class": "7bb967a83f2d59aa223b99591aa8e908eca0045de83fa9f2c17f368f657931d6",
+        "lucene-core-10.6.0.jar": "211424f423ff1afeb891095c2142a20a572e545906251f28b8faaa408d01f934",
+        "lucene-misc-10.6.0.jar": "76ef19cea86639c47f527af66ef71ac2fdfc1ec03d266caee3e394aac586f62e"
+      },
+      "oracle": {
+        "oracle": "b66fd848606143078b89d8e9f0866d295eca6bb15d13a0c4e9696379c1ed03eb"
+      },
+      "pool": {
+        "infino": "31ebc2540d1459e0cadaf92f236e2c66fff5a9521dc4f6751491b636577df932"
+      },
+      "relative": {
+        "relative": "6072f43bd819d717db71f6600dd8a73ad3e2cc7a2a23d343e7347eebaaad36d3"
+      },
+      "tantivy": {
+        "tantivy": "efd7483983507b37044eb56829a3151a33c21eab407a77edb706d834d57fb718"
+      },
+      "tantivy-lto": {
+        "tantivy-lto": "4d90b114704d5519f299236c2b9d0ee3d230cbb807049d2a4fee0ce50eb8abc1"
+      }
+    },
+    "wiki": {
+      "boost": {
+        "tantivy": "efd7483983507b37044eb56829a3151a33c21eab407a77edb706d834d57fb718"
+      },
+      "bp": {
+        "BPMillion$Schedule.class": "cf5644cb49f81d6d3fb0b6f6ac607849173a43ceb4464859b2e8a3a3c1146fe1",
+        "BPMillion$Snapshot.class": "ac00e1b55ec75c9b9c057269d148a051111ed61f8085b5705ec03da9a5356342",
+        "BPMillion$Tokens.class": "51660fc8a2aed10f7ecdfbccd3c30f2b442d49f55cf95ec078fcb627dbe252ed",
+        "BPMillion.class": "92a09b5ebe2daeda4e6f4238c8504b54c5747207b4fa39100149dfd351359ce3",
+        "lucene-core-10.6.1.jar": "13a83b0285b887009bc9f5c02bef91638bf762dc43a74b612cb0cbcc8fe9606c",
+        "lucene-misc-10.6.1.jar": "8d1aa95bb3ab8417fe0b9835349acf5495b7009b31a9cb0c5af667221f0934d1"
+      },
+      "bp0": {
+        "BPMillion$Schedule.class": "cf5644cb49f81d6d3fb0b6f6ac607849173a43ceb4464859b2e8a3a3c1146fe1",
+        "BPMillion$Snapshot.class": "ac00e1b55ec75c9b9c057269d148a051111ed61f8085b5705ec03da9a5356342",
+        "BPMillion$Tokens.class": "51660fc8a2aed10f7ecdfbccd3c30f2b442d49f55cf95ec078fcb627dbe252ed",
+        "BPMillion.class": "92a09b5ebe2daeda4e6f4238c8504b54c5747207b4fa39100149dfd351359ce3",
+        "lucene-core-10.6.0.jar": "211424f423ff1afeb891095c2142a20a572e545906251f28b8faaa408d01f934",
+        "lucene-misc-10.6.0.jar": "76ef19cea86639c47f527af66ef71ac2fdfc1ec03d266caee3e394aac586f62e"
+      },
+      "compact": {
+        "infino": "31ebc2540d1459e0cadaf92f236e2c66fff5a9521dc4f6751491b636577df932"
+      },
+      "compact-lto": {
+        "infino-lto": "f3884b3dfe161dc68e70c332b620f61741ab582500334101d2e328d5fc48c7cf"
+      },
+      "infino": {
+        "infino": "31ebc2540d1459e0cadaf92f236e2c66fff5a9521dc4f6751491b636577df932"
+      },
+      "infino-lto": {
+        "infino-lto": "f3884b3dfe161dc68e70c332b620f61741ab582500334101d2e328d5fc48c7cf"
+      },
+      "infino101": {
+        "infino101": "7c32bf285084b62243e45d170ee9150d06b7a23d5b56344bfafb54612afe2858"
+      },
+      "lucene": {
+        "MillionLucene$Schedule.class": "cbf21bb5a4d70437302e5013c5be47d7d1416ba84c3b3cdc5a2ca40961f48e38",
+        "MillionLucene$Snapshot.class": "7faa7590c21f7dbd11a009f0bb59a68ec6ecc4d5b9e229dca62d856b95130af0",
+        "MillionLucene$Tokens.class": "16d8858dd1fd31bc79db22ced49f2d90811d5df263ddea932f992c1920d313cd",
+        "MillionLucene.class": "7bb967a83f2d59aa223b99591aa8e908eca0045de83fa9f2c17f368f657931d6",
+        "lucene-core-10.6.1.jar": "13a83b0285b887009bc9f5c02bef91638bf762dc43a74b612cb0cbcc8fe9606c",
+        "lucene-misc-10.6.1.jar": "8d1aa95bb3ab8417fe0b9835349acf5495b7009b31a9cb0c5af667221f0934d1"
+      },
+      "lucene0": {
+        "MillionLucene$Schedule.class": "cbf21bb5a4d70437302e5013c5be47d7d1416ba84c3b3cdc5a2ca40961f48e38",
+        "MillionLucene$Snapshot.class": "7faa7590c21f7dbd11a009f0bb59a68ec6ecc4d5b9e229dca62d856b95130af0",
+        "MillionLucene$Tokens.class": "16d8858dd1fd31bc79db22ced49f2d90811d5df263ddea932f992c1920d313cd",
+        "MillionLucene.class": "7bb967a83f2d59aa223b99591aa8e908eca0045de83fa9f2c17f368f657931d6",
+        "lucene-core-10.6.0.jar": "211424f423ff1afeb891095c2142a20a572e545906251f28b8faaa408d01f934",
+        "lucene-misc-10.6.0.jar": "76ef19cea86639c47f527af66ef71ac2fdfc1ec03d266caee3e394aac586f62e"
+      },
+      "oracle": {
+        "oracle": "d3b7c5d6261b3b6aa924af6904e28c24d57e5e5b607103b333ab19e9aab1c513"
+      },
+      "pool": {
+        "infino": "31ebc2540d1459e0cadaf92f236e2c66fff5a9521dc4f6751491b636577df932"
+      },
+      "relative": {
+        "relative": "0e3e7ca5bfe23bd988af734989af99bd04534b84adfb24abc62ec17baa00347b"
+      },
+      "tantivy": {
+        "tantivy": "efd7483983507b37044eb56829a3151a33c21eab407a77edb706d834d57fb718"
+      },
+      "tantivy-lto": {
+        "tantivy-lto": "4d90b114704d5519f299236c2b9d0ee3d230cbb807049d2a4fee0ce50eb8abc1"
+      }
+    }
+  },
+  "inputs": {
+    "scidocs": "26e82400a5212efc73e0590512cc4ba7da6f0f43398666feec304ba5d8d8395f",
+    "wiki": "b67a363a60f9bc1856b098d22ac8198807889db217c9ca7fdfdb2d701dc4c397"
+  },
+  "machine": "arm64",
+  "orders": {
+    "A": [
+      "infino101",
+      "lucene",
+      "boost",
+      "compact",
+      "relative",
+      "tantivy-lto",
+      "bp0",
+      "pool",
+      "tantivy",
+      "lucene0",
+      "compact-lto",
+      "infino-lto",
+      "infino",
+      "bp"
+    ],
+    "B": [
+      "bp",
+      "infino",
+      "infino-lto",
+      "compact-lto",
+      "lucene0",
+      "tantivy",
+      "pool",
+      "bp0",
+      "tantivy-lto",
+      "relative",
+      "compact",
+      "boost",
+      "lucene",
+      "infino101"
+    ],
+    "C": [
+      "tantivy-lto",
+      "bp0",
+      "pool",
+      "tantivy",
+      "lucene0",
+      "compact-lto",
+      "infino-lto",
+      "infino",
+      "bp",
+      "infino101",
+      "lucene",
+      "boost",
+      "compact",
+      "relative"
+    ],
+    "D": [
+      "relative",
+      "compact",
+      "boost",
+      "lucene",
+      "infino101",
+      "bp",
+      "infino",
+      "infino-lto",
+      "compact-lto",
+      "lucene0",
+      "tantivy",
+      "pool",
+      "bp0",
+      "tantivy-lto"
+    ]
+  },
+  "platform": "Darwin"
+}

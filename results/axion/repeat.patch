@@ -1,0 +1,39 @@
+--- a/setup.sh
++++ b/setup.sh
+@@ -4,3 +4,4 @@
+ cd "$HOME/fast-bm25-validation"
+-test "$(uname -m)" = aarch64 && test "$(nproc)" = 4
++test "$(uname -m)" = aarch64
++test "$(nproc)" = 4
+ date -u
+--- a/load.rs
++++ b/load.rs
+@@ -4,2 +4,8 @@
+     shareable(&reader);
++    // A worker that panics can never reach the next barrier. Fail the whole run.
++    let report_panic = std::panic::take_hook();
++    std::panic::set_hook(Box::new(move |info| {
++        report_panic(info);
++        std::process::exit(21);
++    }));
+     let mut plan=open("plan.bin");
+--- a/Load.java
++++ b/Load.java
+@@ -68,3 +68,10 @@
+             }
+-            gate.await(); MillionLucene.signal("start");
++            gate.await();
++            try {
++                MillionLucene.signal("start");
++            } catch (IOException e) {
++                // The other threads are already waiting for the release signal.
++                e.printStackTrace();
++                Runtime.getRuntime().halt(21);
++            }
+             long start=System.nanoTime();
+--- a/phase2.sh
++++ b/phase2.sh
+@@ -11,2 +11,2 @@
+ date -u
+-python "$BASE/bin/run2.py"
++timeout --kill-after=10s "${FAST_BM25_PHASE2_TIMEOUT:-30m}" python "$BASE/bin/run2.py"

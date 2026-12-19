@@ -1,0 +1,61 @@
+{
+  "binaries": {
+    "small-high": "b880ff7ca4643e35bd36c561f66a37956f7b4793d8825e514a08e8390cf92bd8"
+  },
+  "clock_sha256": "9bf3c49e305de51353fcd02cb9db082f986758d0e89fe37ea95b97924ccd8811",
+  "collection": "nq",
+  "engine": "small-high",
+  "order": "A",
+  "process_ns": 10371202750,
+  "response_sha256": "3af31c7932173c04c04efd5b553daf4df750da2816d706b4bb39c8872ff79dca",
+  "samples": {
+    "end": {
+      "cycles": 40574721132,
+      "elapsed": 10345239833,
+      "footprint": 714081408,
+      "instructions": 118155067095,
+      "p_cycles": 40372992212,
+      "p_instructions": 117741509074,
+      "p_system": 2854161,
+      "p_user": 231697973,
+      "pageins": 1,
+      "peak": 1024361600,
+      "read_bytes": 0,
+      "resident": 1011367936,
+      "system": 2945532,
+      "user": 233341439,
+      "write_bytes": 0
+    },
+    "start": {
+      "cycles": 25080920490,
+      "elapsed": 6546313125,
+      "footprint": 714032256,
+      "instructions": 60619955868,
+      "p_cycles": 24879191570,
+      "p_instructions": 60206397847,
+      "p_system": 2762230,
+      "p_user": 140621360,
+      "pageins": 1,
+      "peak": 1024361600,
+      "read_bytes": 0,
+      "resident": 1011318784,
+      "system": 2853601,
+      "user": 142264826,
+      "write_bytes": 0
+    }
+  },
+  "sha256": "f61fd104ff131c6d700f89894f845116bf7af024e1a41c029dd48126d60be767",
+  "stdout": {
+    "N": "1000000",
+    "build_ns": "3163240458",
+    "posting_bytes": "167503004",
+    "postings": "43682801",
+    "sha256": "d3f42f0f297c9432a93f147c6a4ff8b12a9f06f235838d13e3e7420f55080b79",
+    "tokens": "60550778",
+    "vocab": "699988"
+  },
+  "timebase": [
+    125,
+    3
+  ]
+}

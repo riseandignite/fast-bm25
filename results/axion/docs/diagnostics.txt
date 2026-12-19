@@ -1,0 +1,38 @@
+Largest absolute drift among 60 panel/configuration/order means scidocs lucene A -3.11094705
+nq candidate p99 vs selected medians 363.37 511.772 934.039 True
+fresh candidate p99 vs selected medians 377.994 510.301 922.603 True
+squad candidate p99 vs selected medians 498.428 554.533 1075.524 True
+shortened candidate p99 vs selected medians 142.315 125.045 215.817 False
+game candidate p99 vs selected medians 444.54 42.013 82.669 False
+scidocs candidate p99 vs selected medians 55.698 69.174 125.691 True
+wiki relative CPU us/request incl. probes 194.09974907999998
+wiki compact-lto CPU us/request incl. probes 485.86391503
+wiki bp CPU us/request incl. probes 899.43112564
+scidocs relative CPU us/request incl. probes 22.39719925
+scidocs compact-lto CPU us/request incl. probes 63.799731050000005
+A-compact-lto delta byte counts {'Pss_Anon': -178782208, 'Pss_File': 0, 'Swap': 0} memory PSI True
+calls >=1 ms (index, qid, us, preceding accumulated search ms) [(3275, 653, 2035.322, 208.000034)]
+B-compact-lto delta byte counts {'Pss_Anon': -179302400, 'Pss_File': 0, 'Swap': 0} memory PSI True
+calls >=1 ms (index, qid, us, preceding accumulated search ms) [(4178, 358, 1962.024, 263.576286)]
+scidocs bp CPU us/request incl. probes 143.41544182
+Phase 1 windows, first and second order
+wiki A-lucene steal, throttle, major faults, swap, PSI cpu/io/memory some us 0 0 0 0 9050 628 0
+wiki A-relative steal, throttle, major faults, swap, PSI cpu/io/memory some us 0 0 0 0 175 0 0
+wiki A-compact-lto steal, throttle, major faults, swap, PSI cpu/io/memory some us 0 0 0 0 1849 0 0
+wiki A-infino-lto steal, throttle, major faults, swap, PSI cpu/io/memory some us 0 0 0 0 1939 54 0
+wiki A-bp steal, throttle, major faults, swap, PSI cpu/io/memory some us 0 0 0 0 13259 1 0
+wiki B-bp steal, throttle, major faults, swap, PSI cpu/io/memory some us 0 0 0 0 11588 1 0
+wiki B-infino-lto steal, throttle, major faults, swap, PSI cpu/io/memory some us 0 0 0 0 6492 44 0
+wiki B-compact-lto steal, throttle, major faults, swap, PSI cpu/io/memory some us 0 0 0 0 3228 0 0
+wiki B-relative steal, throttle, major faults, swap, PSI cpu/io/memory some us 0 0 0 0 518 1 0
+wiki B-lucene steal, throttle, major faults, swap, PSI cpu/io/memory some us 0 0 0 0 10533 3 0
+scidocs A-lucene steal, throttle, major faults, swap, PSI cpu/io/memory some us 0 0 0 0 1104 0 0
+scidocs A-relative steal, throttle, major faults, swap, PSI cpu/io/memory some us 0 0 0 0 3 0 0
+scidocs A-compact-lto steal, throttle, major faults, swap, PSI cpu/io/memory some us 0 0 0 0 16 0 0
+scidocs A-infino-lto steal, throttle, major faults, swap, PSI cpu/io/memory some us 0 0 0 0 18 0 0
+scidocs A-bp steal, throttle, major faults, swap, PSI cpu/io/memory some us 0 0 0 0 101 0 0
+scidocs B-bp steal, throttle, major faults, swap, PSI cpu/io/memory some us 0 0 0 0 1136 0 0
+scidocs B-infino-lto steal, throttle, major faults, swap, PSI cpu/io/memory some us 0 0 0 0 13 0 0
+scidocs B-compact-lto steal, throttle, major faults, swap, PSI cpu/io/memory some us 0 0 0 0 1014 0 0
+scidocs B-relative steal, throttle, major faults, swap, PSI cpu/io/memory some us 0 0 0 0 3 0 0
+scidocs B-lucene steal, throttle, major faults, swap, PSI cpu/io/memory some us 0 0 0 0 953 0 0

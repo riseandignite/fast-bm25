@@ -1,0 +1,58 @@
+{
+  "binaries": {
+    "tantivy-lto": "4d90b114704d5519f299236c2b9d0ee3d230cbb807049d2a4fee0ce50eb8abc1"
+  },
+  "clock_sha256": "517889c36744dac2c96158c8f8f08349ad8ea3a206e633060d8747248bb69d8d",
+  "collection": "wiki",
+  "engine": "tantivy-lto",
+  "order": "A",
+  "process_ns": 84144900166,
+  "response_sha256": "ea44cf2c1152af4529ef3464ac7d76582abfdd1fe764a7a8a976032a77df01cf",
+  "samples": {
+    "end": {
+      "cycles": 354404710467,
+      "elapsed": 84140030125,
+      "footprint": 115458696,
+      "instructions": 1248700205517,
+      "p_cycles": 353178850302,
+      "p_instructions": 1245233189391,
+      "p_system": 15541773,
+      "p_user": 2031050248,
+      "pageins": 0,
+      "peak": 351421088,
+      "read_bytes": 0,
+      "resident": 322748416,
+      "system": 15563007,
+      "user": 2041278425,
+      "write_bytes": 0
+    },
+    "start": {
+      "cycles": 165333172666,
+      "elapsed": 38424686750,
+      "footprint": 111362696,
+      "instructions": 565762318599,
+      "p_cycles": 164880815909,
+      "p_instructions": 564484575093,
+      "p_system": 14546013,
+      "p_user": 941985931,
+      "pageins": 0,
+      "peak": 351421088,
+      "read_bytes": 0,
+      "resident": 318652416,
+      "system": 14556006,
+      "user": 945763596,
+      "write_bytes": 0
+    }
+  },
+  "sha256": "377ab562664f14f961289a9b9156ef2db9e96ae49b7c83bb59a92651347f561c",
+  "stdout": {
+    "df_checked": "10155",
+    "index_bytes": "86126414",
+    "index_ns": "4316587917",
+    "tokens": "60550778"
+  },
+  "timebase": [
+    125,
+    3
+  ]
+}

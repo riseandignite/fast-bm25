@@ -1,0 +1,145 @@
+{
+  "binaries": {
+    "infino-lto": "0cf8fa31170f054a94f214839d7acd35d8795646ff10bdc1bfe5b36566c4a13b"
+  },
+  "clock_sha256": "b8d97533f406115087555b88b3c530380fe09faebcb12352e8ea17b168fafdee",
+  "collection": "scidocs",
+  "engine": "compact-lto",
+  "order": "B",
+  "process_ns": 1046041813,
+  "response_sha256": "3e1c1b6eba7434951ef285c35e0f835cebafe78fa1f8dd3dc838302a791068a4",
+  "samples": {
+    "end": {
+      "cgroup_cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nice_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 0,
+        "nr_throttled": 0,
+        "system_usec": 7435885,
+        "throttled_usec": 0,
+        "usage_usec": 468573836,
+        "user_usec": 461137950
+      },
+      "cpu_max": "max 100000",
+      "elapsed": 1044752155,
+      "hz": 100,
+      "minor_faults": 1001,
+      "monotonic_ns": 286675646,
+      "pageins": 0,
+      "peak_rss": 233201664,
+      "pressure": {
+        "cpu": "some avg10=0.02 avg60=0.02 avg300=0.17 total=11811444\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+        "io": "some avg10=0.04 avg60=0.05 avg300=0.20 total=8679388\nfull avg10=0.04 avg60=0.05 avg300=0.20 total=7841248",
+        "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=0\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0"
+      },
+      "private": 52236288,
+      "process_cpu_ns": 1055590295,
+      "pss": 52399104,
+      "resident": 54104064,
+      "smaps_bytes": {
+        "Private_Clean": 10944512,
+        "Private_Dirty": 41291776,
+        "Pss": 52399104,
+        "Pss_Anon": 41291776,
+        "Pss_File": 11107328,
+        "Rss": 54104064,
+        "Swap": 0
+      },
+      "status_bytes": {
+        "RssAnon": 41291776,
+        "RssFile": 12812288,
+        "VmHWM": 233201664,
+        "VmRSS": 54104064,
+        "VmSwap": 0
+      },
+      "system_cpu_ticks": [
+        166218,
+        0,
+        6279,
+        195565,
+        2415,
+        0,
+        5,
+        0
+      ],
+      "system_ticks": 3,
+      "threads": 2,
+      "user_ticks": 102
+    },
+    "start": {
+      "cgroup_cpu": {
+        "burst_usec": 0,
+        "core_sched.force_idle_usec": 0,
+        "nice_usec": 0,
+        "nr_bursts": 0,
+        "nr_periods": 0,
+        "nr_throttled": 0,
+        "system_usec": 7432886,
+        "throttled_usec": 0,
+        "usage_usec": 468286842,
+        "user_usec": 460853956
+      },
+      "cpu_max": "max 100000",
+      "elapsed": 757459005,
+      "hz": 100,
+      "minor_faults": 1000,
+      "monotonic_ns": 0,
+      "pageins": 0,
+      "peak_rss": 233406464,
+      "pressure": {
+        "cpu": "some avg10=0.02 avg60=0.02 avg300=0.17 total=11810430\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+        "io": "some avg10=0.04 avg60=0.05 avg300=0.20 total=8679388\nfull avg10=0.04 avg60=0.05 avg300=0.20 total=7841248",
+        "memory": "some avg10=0.00 avg60=0.00 avg300=0.00 total=0\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0"
+      },
+      "private": 231538688,
+      "process_cpu_ns": 768980023,
+      "pss": 231701504,
+      "resident": 233406464,
+      "smaps_bytes": {
+        "Private_Clean": 10944512,
+        "Private_Dirty": 220594176,
+        "Pss": 231701504,
+        "Pss_Anon": 220594176,
+        "Pss_File": 11107328,
+        "Rss": 233406464,
+        "Swap": 0
+      },
+      "status_bytes": {
+        "RssAnon": 220594176,
+        "RssFile": 12812288,
+        "VmHWM": 233406464,
+        "VmRSS": 233406464,
+        "VmSwap": 0
+      },
+      "system_cpu_ticks": [
+        166189,
+        0,
+        6278,
+        195479,
+        2415,
+        0,
+        5,
+        0
+      ],
+      "system_ticks": 2,
+      "threads": 2,
+      "user_ticks": 74
+    }
+  },
+  "sha256": "61cf9cf2c3d309e9e2887f98f8dc92b0cea0a68f638f5c002f11e8f1bae197a6",
+  "stdout": {
+    "df_checked": "3197",
+    "index_bytes": "4777943",
+    "index_ns": "536933790",
+    "map_payload_bytes": "102632",
+    "moved": "25655",
+    "nonempty": "25657",
+    "tokens": "4673723"
+  },
+  "timebase": [
+    1,
+    1
+  ]
+}

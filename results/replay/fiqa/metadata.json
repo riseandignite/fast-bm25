@@ -1,0 +1,27 @@
+{
+  "cutoff": 2767,
+  "documents": 57638,
+  "files": {
+    "A.bin": "295cac24335906df161e67b59dfd2da81eb50f76034702fc878fa7cb09a8c8af",
+    "B.bin": "3046c8bc6cef98919b0bc903275e978df073dda8deeb227ab38c0322b57cb17f",
+    "C.bin": "696e1dfb2ab19c95694ba6cb309005710c6ef96a1c2679c993029e5aaa73d6a6",
+    "D.bin": "b672dd1891715b321b9d47b723b1d4f0dfb0662ce6359843dfe00ad86bf9958d",
+    "df.tsv": "1d68fada0422728e6f24db9928006866aab6f7ad2097e3ef229e031a7d815b0b",
+    "features.json": "f93972f025ccf65a656ffa74068835e5c8373a3e10ec2ad6d7f7054c11723955",
+    "qrels.json": "28d853ed2e9223c13342cf2ab4e21599cf537ea676296f2ac56e22241bb933d7",
+    "queries.bin": "103f6ae2fe4246fff4c655342c33346d99ea92b73bc64b8579398a502cea6eb3",
+    "text.bin": "31b7214eca8662752fb53a17cd444252c8345a19737b01669d0f876cb787fac9"
+  },
+  "name": "fiqa",
+  "nonempty": 57600,
+  "panels": [
+    [
+      "fiqa",
+      648,
+      1218200
+    ]
+  ],
+  "query_terms": 1730,
+  "questions": 648,
+  "tokens": 7995156
+}
